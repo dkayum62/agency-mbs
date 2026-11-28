@@ -1,4 +1,8 @@
-# Prism — Institutional Agency MBS, REMIC & MSR Valuation and Risk Platform
+<p align="center">
+  <img src="assets/axiomprism_3d_hero.png" alt="axiomPRISM Institutional Agency MBS, REMIC & MSR Platform" width="78%" />
+</p>
+
+# `axiomPRISM` — Institutional Agency MBS, REMIC & MSR Valuation and Risk Platform
 
 **Enterprise Software Licensing & Independent Quantitative Advisory · By Donald A Kayum, MA(Oxon) ACA**
 
@@ -8,11 +12,11 @@
 
 While **Volumes I & II** establish the complete mathematical and desk-execution framework—and the private companion labs illustrate core equations on small synthetic cohorts—running an active **Agency MBS trading desk, bank `ALM` / Treasury book, mortgage REIT, `MSR` servicing portfolio, or `SR 26-2` / `PRA SS1/23` model-validation program** requires industrial throughput, live security coverage, and auditable governance.
 
-**`Prism`** is the commercial institutional valuation, structuring, and risk platform built directly on the unified post-LIBOR architecture of *Volumes I & II*.
+**`axiomPRISM`** is the commercial institutional valuation, structuring, and risk platform built directly on the unified post-LIBOR architecture of *Volumes I & II*.
 
 ---
 
-## Core Institutional Capabilities of `Prism`
+## Core Institutional Capabilities of `axiomPRISM`
 
 ### 1. Full Single-Family Agency Collateral & Wrapper Coverage
 - **Pass-Throughs & Specified Pools:** Complete `UMBS` (`30Y`, `20Y`, `15Y`, `10Y`) and `GNMA I & II` stacks across Low-Loan-Balance (`LLB`), State/Geographic stories (`NY`, `FL`, `TX`, `PR`), High-`LTV`, Seasoned/Lock-In, Modified/Reperforming, and `FHA`/`VA IRRRL` streamline cohorts.
@@ -37,7 +41,7 @@ While **Volumes I & II** establish the complete mathematical and desk-execution 
 
 ## Three-Tier Ecosystem Comparison
 
-| Capability Dimension | Private Companion Labs (`Labs 01–08`) | *Agency MBS* Volumes I & II (`584` pp.) | **`Prism`** Enterprise Platform & Advisory |
+| Capability Dimension | Private Companion Labs (`Labs 01–08`) | *Agency MBS* Volumes I & II (`584` pp.) | **`axiomPRISM`** Enterprise Platform & Advisory |
 | :--- | :--- | :--- | :--- |
 | **Access Model** | Controlled Verified-Reader / Faculty Access | Print Hardcover / Paperback & Team Digital | Commercial Institutional License / Advisory |
 | **Target Use Case** | University `MFE` coursework & intuition | Complete mathematical & desk reference | Live trading, `ALM`, `MSR` hedging & `MRM` validation |
@@ -51,9 +55,9 @@ While **Volumes I & II** establish the complete mathematical and desk-execution 
 
 Led by **Donald A Kayum, MA(Oxon) ACA** (`30+` years across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent `FHFA AB 2017-03` / structured-mortgage valuation & litigation advisory), institutional engagements are available across four tracks:
 
-1. **`Prism` Platform Demonstrations & Enterprise Licensing** (Trading desks, mortgage REITs, bank `ALM` / Treasury, and `MSR` servicers)
+1. **`axiomPRISM` Platform Demonstrations & Enterprise Licensing** (Trading desks, mortgage REITs, bank `ALM` / Treasury, and `MSR` servicers)
 2. **Independent Model Risk Validation & Benchmarking** (`Federal Reserve SR 26-2`, `PRA SS1/23`, `FHFA AB 2017-03`, and `FRTB MAR32 PLA` shadow-model benchmarking)
 3. **Portfolio, `REMIC` & `MSR` Valuation Advisory** (`ASC 860-50` fair-value governance, `ASC 310-20`, and `FFIEC` stress frameworks)
 4. **Structured-Mortgage & Fixed-Income Litigation / Expert Witness Support**
 
-To schedule an executive walkthrough of **`Prism`** or discuss an advisory engagement, open a request via **[Institutional Inquiry Form →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)**.
+To schedule an executive walkthrough of **`axiomPRISM`** or discuss an advisory engagement, open a request via **[Institutional Inquiry Form →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)**.

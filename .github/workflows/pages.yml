@@ -40,7 +40,7 @@ jobs:
         run: |
           mkdir -p _site/assets
           cp docs/index.html docs/robots.txt docs/sitemap.xml _site/
-          cp assets/*.png _site/assets/
+          cp assets/*.png assets/*.svg _site/assets/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

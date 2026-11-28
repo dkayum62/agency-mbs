@@ -1,12 +1,12 @@
-name: "Prism Platform Demo, Advisory & Institutional Book Licensing"
-description: "Schedule a Prism platform walkthrough, independent model-validation / valuation advisory call, or multi-seat Desk Pack order."
+name: "axiomPRISM Platform Demo, Advisory & Institutional Book Licensing"
+description: "Schedule an axiomPRISM platform walkthrough, independent model-validation / valuation advisory call, or multi-seat Desk Pack order."
 title: "[Institutional Inquiry] "
 labels: ["institutional-inquiry"]
 body:
   - type: markdown
     attributes:
       value: |
-        Use this form to request an executive demonstration of the **`Prism`** Agency MBS, REMIC & MSR platform, discuss independent model-risk validation (`SR 26-2` / `PRA SS1/23` / `FHFA AB 2017-03`) or litigation advisory, or arrange multi-seat **Volume I & II** Desk Packs. *(Note: Because GitHub issues are public, please share only general organizational contact details below so we can follow up privately via email.)*
+        Use this form to request an executive demonstration of the **`axiomPRISM`** Agency MBS, REMIC & MSR platform, discuss independent model-risk validation (`SR 26-2` / `PRA SS1/23` / `FHFA AB 2017-03`) or litigation advisory, or arrange multi-seat **Volume I & II** Desk Packs. *(Note: Because GitHub issues are public, please share only general organizational contact details below so we can follow up privately via email.)*
   - type: input
     id: name_title
     attributes:
@@ -26,7 +26,7 @@ body:
     attributes:
       label: "Primary Inquiry Track"
       options:
-        - "Prism Enterprise Platform Demonstration & Licensing"
+        - "axiomPRISM Enterprise Platform Demonstration & Licensing"
         - "Multi-Seat Desk Pack / Enterprise Site License (Volumes I & II)"
         - "Independent Model Validation & Benchmarking (SR 26-2 / PRA SS1/23 / MAR32)"
         - "Portfolio, REMIC, or MSR Valuation & Accounting Advisory (ASC 860-50 / 310-20)"

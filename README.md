@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/hero_books_and_prism_banner.png" alt="Agency MBS Volumes I & II and Prism Institutional Platform — Donald A Kayum, MA(Oxon) ACA" width="100%" />
+<img src="assets/hero_books_and_prism_banner.png" alt="Agency MBS Volumes I & II and axiomPRISM Institutional Platform — Donald A Kayum, MA(Oxon) ACA" width="100%" />
 
 <br/>
 
-[![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20Prism%20Showcase-C9A24B?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
+[![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20axiomPRISM%20Showcase-C9A24B?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
 [![46 Chapters](https://img.shields.io/badge/Two--Volume%20Set-46%20Chapters%20%C2%B7%20584%20pp.-0C1D36?style=for-the-badge)](BOOK_CONTENTS.md)
-[![Prism Platform](https://img.shields.io/badge/Enterprise%20Suite-Prism%20Platform%20%26%20Advisory-A63827?style=for-the-badge)](PRISM_PLATFORM.md)
+[![axiomPRISM Platform](https://img.shields.io/badge/Enterprise%20Suite-axiomPRISM%20Platform%20%26%20Advisory-A63827?style=for-the-badge)](PRISM_PLATFORM.md)
 [![Request Lab Access](https://img.shields.io/badge/Companion%20Labs-Request%20Reader%20%2F%20Faculty%20Access-1B6B5A?style=for-the-badge)](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
 [![12-Week Syllabus](https://img.shields.io/badge/MFE%20%26%20Desk%20Course-12--Week%20Syllabus-1E416E?style=for-the-badge)](SYLLABUS.md)
 
@@ -14,7 +14,7 @@
 
 ---
 
-## Official Portal: *Agency MBS* (Volumes I & II) & The `Prism` Platform
+## Official Portal: *Agency MBS* (Volumes I & II) & The `axiomPRISM` Platform
 
 Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the official public portal for a unified **three-tier quantitative fixed-income ecosystem** spanning U.S. Single-Family Agency Pass-Throughs (`UMBS`, `FNMA`, `FHLMC`, `GNMA I & II`), Specified Pools, `IO`/`PO` Strips, Three-Agency `CMO`/`REMIC` Waterfalls, and Mortgage Servicing Rights (`MSRs`):
 
@@ -22,7 +22,7 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 | :--- | :--- | :--- |
 | **Tier 1 · Companion Python Labs** | **8 Verified-Access Jupyter Notebooks + [12-Week Syllabus](SYLLABUS.md)** | **Controlled Reader & Faculty Access:** Self-contained `NumPy` / `SciPy` labs illustrating core mathematical laws across Volumes I & II. **[Request Access →](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)** |
 | **Tier 2 · Two-Volume Reference** | ***Agency MBS* — Volumes I & II** *(`46` Chapters · `584` Print pp. · `55` Vector Figures)* | **Print Hardcover / Paperback & Team Digital Packs:** Complete post-LIBOR theory, behavioral physics, prospectus `REMIC`s, `GAAP`/`FFIEC`/`MAR32` governance & `MSR` hedging. **[Explore All 46 Chapters →](BOOK_CONTENTS.md)** |
-| **Tier 3 · Enterprise Platform** | **[`Prism` Institutional Suite & Advisory](PRISM_PLATFORM.md)** | **Commercial License & Independent Advisory:** Production `CUSIP` pass-throughs/wrappers/`ARMs`, three-agency `FNR`/`FHR`/`GNR` `REMIC` studio, daily Explain, loan-tape `MSR`s & `SR 26-2` / `SS1/23` validation. **[Request Briefing →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)** |
+| **Tier 3 · Enterprise Platform** | **[`axiomPRISM` Institutional Suite & Advisory](PRISM_PLATFORM.md)** | **Commercial License & Independent Advisory:** Production `CUSIP` pass-throughs/wrappers/`ARMs`, three-agency `FNR`/`FHR`/`GNR` `REMIC` studio, daily Explain, loan-tape `MSR`s & `SR 26-2` / `SS1/23` validation. **[Request Briefing →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)** |
 
 ---
 
@@ -92,12 +92,16 @@ Verified book readers, university `MFE` / quantitative-finance instructors, and 
 
 ---
 
-## Institutional Production & Advisory: The `Prism` Platform
+## Institutional Production & Advisory: The `axiomPRISM` Platform
+
+<p align="center">
+  <img src="assets/axiomprism_3d_hero.png" alt="axiomPRISM 3D Hexagonal Lattice-Crystal Refracting Agency MBS Analytics" width="76%" />
+</p>
 
 For trading desks, bank `ALM` / Treasury groups, mortgage REITs, `MSR` servicers, and `SR 26-2` / `PRA SS1/23` / `FHFA AB 2017-03` validation teams requiring live `CUSIP` stacks, automated `FNR`/`FHR`/`GNR` prospectus `REMIC` waterfalls, sub-second risk cubes, or loan-level `MSR` & `GAAP` analytics:
 
-- **Explore `Prism` Capabilities & Governance:** **[PRISM_PLATFORM.md](PRISM_PLATFORM.md)**
-- **Schedule a `Prism` Demo, Advisory Briefing, or Multi-Seat Book License:** **[Open Institutional Inquiry →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)**
+- **Explore `axiomPRISM` Capabilities & Governance:** **[PRISM_PLATFORM.md](PRISM_PLATFORM.md)**
+- **Schedule an `axiomPRISM` Demo, Advisory Briefing, or Multi-Seat Book License:** **[Open Institutional Inquiry →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)**
 
 ---
 

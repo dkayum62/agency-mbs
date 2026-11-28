@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1032" height="284" viewBox="0 0 1032 284">
+  <defs>
+    <radialGradient id="ui_lk_dk_haloCyan" gradientUnits="userSpaceOnUse" cx="128.067" cy="142" r="126.067">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.26"/>
+      <stop offset="0.52" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ui_lk_dk_haloViolet" gradientUnits="userSpaceOnUse" cx="140.547" cy="146.16" r="115.981">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="0.55" stop-color="#A855F7" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ui_lk_dk_faceL" gradientUnits="userSpaceOnUse" x1="69.827" y1="83.76" x2="128.067" y2="171.12">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_faceR" gradientUnits="userSpaceOnUse" x1="128.067" y1="83.76" x2="186.307" y2="171.12">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_faceB" gradientUnits="userSpaceOnUse" x1="69.827" y1="142" x2="186.307" y2="200.24">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_latR" gradientUnits="userSpaceOnUse" x1="128.067" y1="83.76" x2="186.307" y2="176.944">
+      <stop offset="0" stop-color="#C084FC"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_latB" gradientUnits="userSpaceOnUse" x1="69.827" y1="153.648" x2="186.307" y2="188.592">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_spectralStroke" gradientUnits="userSpaceOnUse" x1="24.067" y1="38" x2="232.067" y2="246">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.26" stop-color="#6366F1"/>
+      <stop offset="0.52" stop-color="#A855F7"/>
+      <stop offset="0.74" stop-color="#EC4899"/>
+      <stop offset="0.88" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_topAccent" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1032" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.26" stop-color="#6366F1"/>
+      <stop offset="0.52" stop-color="#A855F7"/>
+      <stop offset="0.74" stop-color="#EC4899"/>
+      <stop offset="0.88" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_prismEdge" gradientUnits="userSpaceOnUse" x1="39.667" y1="38" x2="216.467" y2="246">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.50" stop-color="#E0F2FE"/>
+      <stop offset="0.82" stop-color="#DDD6FE"/>
+      <stop offset="1" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_axiomFill" gradientUnits="userSpaceOnUse" x1="255.573" y1="84.8" x2="602.812" y2="199.2">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.45" stop-color="#7DD3FC"/>
+      <stop offset="0.78" stop-color="#BAE6FD"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <linearGradient id="ui_lk_dk_prismFill" gradientUnits="userSpaceOnUse" x1="608.532" y1="84.8" x2="1011.861" y2="199.2">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.60" stop-color="#F8FAFC"/>
+      <stop offset="0.85" stop-color="#E0F2FE"/>
+      <stop offset="1" stop-color="#EDE9FE"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128.067" cy="142" r="126.067" fill="url(#ui_lk_dk_haloCyan)"/>
+  <circle cx="140.547" cy="146.16" r="115.981" fill="url(#ui_lk_dk_haloViolet)"/>
+  <g id="ui_lk_dk_inner_cube_fills">
+    <polygon points="128.067,142 128.067,83.76 77.629,112.88 77.629,171.12" fill="url(#ui_lk_dk_faceL)"/>
+    <polygon points="128.067,142 128.067,83.76 178.504,112.88 178.504,171.12" fill="url(#ui_lk_dk_faceR)"/>
+    <polygon points="128.067,142 77.629,171.12 128.067,200.24 178.504,171.12" fill="url(#ui_lk_dk_faceB)"/>
+  </g>
+  <g id="ui_lk_dk_lattice_3x3" fill="none" stroke-linecap="round">
+    <line x1="128.067" y1="122.587" x2="77.629" y2="151.707" stroke="#38BDF8" stroke-opacity="0.86" stroke-width="2.392"/>
+    <line x1="111.254" y1="151.707" x2="111.254" y2="93.467" stroke="#38BDF8" stroke-opacity="0.86" stroke-width="2.392"/>
+    <line x1="128.067" y1="122.587" x2="178.504" y2="151.707" stroke="url(#ui_lk_dk_latR)" stroke-opacity="0.84" stroke-width="2.392"/>
+    <line x1="144.879" y1="151.707" x2="144.879" y2="93.467" stroke="url(#ui_lk_dk_latR)" stroke-opacity="0.84" stroke-width="2.392"/>
+    <line x1="111.254" y1="151.707" x2="161.692" y2="180.827" stroke="url(#ui_lk_dk_latB)" stroke-opacity="0.80" stroke-width="2.392"/>
+    <line x1="144.879" y1="151.707" x2="94.442" y2="180.827" stroke="url(#ui_lk_dk_latB)" stroke-opacity="0.80" stroke-width="2.392"/>
+    <line x1="128.067" y1="103.173" x2="77.629" y2="132.293" stroke="#38BDF8" stroke-opacity="0.86" stroke-width="2.392"/>
+    <line x1="94.442" y1="161.413" x2="94.442" y2="103.173" stroke="#38BDF8" stroke-opacity="0.86" stroke-width="2.392"/>
+    <line x1="128.067" y1="103.173" x2="178.504" y2="132.293" stroke="url(#ui_lk_dk_latR)" stroke-opacity="0.84" stroke-width="2.392"/>
+    <line x1="161.692" y1="161.413" x2="161.692" y2="103.173" stroke="url(#ui_lk_dk_latR)" stroke-opacity="0.84" stroke-width="2.392"/>
+    <line x1="94.442" y1="161.413" x2="144.879" y2="190.533" stroke="url(#ui_lk_dk_latB)" stroke-opacity="0.80" stroke-width="2.392"/>
+    <line x1="161.692" y1="161.413" x2="111.254" y2="190.533" stroke="url(#ui_lk_dk_latB)" stroke-opacity="0.80" stroke-width="2.392"/>
+    <line x1="128.067" y1="83.76" x2="77.629" y2="112.88" stroke="#38BDF8" stroke-opacity="0.94" stroke-width="2.392"/>
+    <line x1="77.629" y1="171.12" x2="77.629" y2="112.88" stroke="#38BDF8" stroke-opacity="0.94" stroke-width="2.392"/>
+    <line x1="128.067" y1="83.76" x2="178.504" y2="112.88" stroke="url(#ui_lk_dk_latR)" stroke-opacity="0.94" stroke-width="2.392"/>
+    <line x1="178.504" y1="171.12" x2="178.504" y2="112.88" stroke="url(#ui_lk_dk_latR)" stroke-opacity="0.94" stroke-width="2.392"/>
+    <line x1="77.629" y1="171.12" x2="128.067" y2="200.24" stroke="url(#ui_lk_dk_latB)" stroke-opacity="0.92" stroke-width="2.392"/>
+    <line x1="178.504" y1="171.12" x2="128.067" y2="200.24" stroke="url(#ui_lk_dk_latB)" stroke-opacity="0.92" stroke-width="2.392"/>
+    <line x1="128.067" y1="142" x2="128.067" y2="83.76" stroke="#BAE6FD" stroke-opacity="0.94" stroke-width="3.432"/>
+    <line x1="128.067" y1="142" x2="77.629" y2="171.12" stroke="#6EE7B7" stroke-opacity="0.94" stroke-width="3.432"/>
+    <line x1="128.067" y1="142" x2="178.504" y2="171.12" stroke="#DDD6FE" stroke-opacity="0.94" stroke-width="3.432"/>
+  </g>
+  <g id="ui_lk_dk_spectral_hex_struts" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128.067,38 L218.133,90 L218.133,194 L128.067,246 L38,194 L38,90 Z M38,90 L218.133,194 M218.133,90 L38,194 M38,90 L128.067,246 M218.133,90 L128.067,246" stroke="url(#ui_lk_dk_spectralStroke)" stroke-opacity="0.32" stroke-width="8.892"/>
+    <path d="M128.067,38 L218.133,90 L218.133,194 L128.067,246 L38,194 L38,90 Z M38,90 L218.133,194 M218.133,90 L38,194 M38,90 L128.067,246 M218.133,90 L128.067,246" stroke="url(#ui_lk_dk_spectralStroke)" stroke-opacity="0.98" stroke-width="4.68"/>
+  </g>
+  <g id="ui_lk_dk_primary_prism" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128.067,38 L218.133,194 L128.067,246 L38,194 Z M128.067,38 L128.067,142" stroke="#7DD3FC" stroke-opacity="0.28" stroke-width="11.96"/>
+    <path d="M128.067,38 L218.133,194 L128.067,246 L38,194 Z M128.067,38 L128.067,142" stroke="url(#ui_lk_dk_prismEdge)" stroke-width="6.656"/>
+    <circle cx="128.067" cy="38" r="4.368" fill="#FFFFFF" fill-opacity="0.95" stroke="none"/>
+    <circle cx="218.133" cy="194" r="4.368" fill="#FFFFFF" fill-opacity="0.95" stroke="none"/>
+    <circle cx="128.067" cy="246" r="4.368" fill="#FFFFFF" fill-opacity="0.95" stroke="none"/>
+    <circle cx="38" cy="194" r="4.368" fill="#FFFFFF" fill-opacity="0.95" stroke="none"/>
+  </g>
+  <g id="ui_lk_dk_wordmark">
+    <path d="M300.784,181.103 Q294.656,186.397 288.986,188.836 Q283.337,191.275 276.876,191.275 Q267.308,191.275 261.43,185.647 Q255.573,179.998 255.573,171.202 Q255.573,165.408 258.2,160.947 Q260.847,156.486 265.203,153.798 Q269.58,151.088 275.896,149.921 Q279.877,149.129 290.987,148.67 Q302.097,148.211 306.912,146.336 Q308.267,141.5 308.267,138.311 Q308.267,134.204 305.286,131.87 Q301.18,128.618 293.301,128.618 Q285.859,128.618 281.128,131.912 Q276.417,135.184 274.27,141.25 L262.348,140.207 Q265.995,129.911 273.916,124.449 Q281.837,118.968 293.884,118.968 Q306.703,118.968 314.207,125.096 Q319.939,129.66 319.939,136.956 Q319.939,142.479 318.313,149.775 L314.457,166.971 Q312.644,175.183 312.644,180.332 Q312.644,183.584 314.082,189.712 L302.159,189.712 Q301.18,186.314 300.784,181.103 Z M305.14,154.673 Q302.68,155.653 299.846,156.174 Q297.011,156.695 290.362,157.279 Q280.065,158.175 275.834,159.592 Q271.602,160.989 269.455,164.053 Q267.308,167.117 267.308,170.827 Q267.308,175.767 270.727,178.956 Q274.145,182.145 280.461,182.145 Q286.318,182.145 291.717,179.06 Q297.136,175.976 300.263,170.431 Q303.389,164.887 305.14,154.673 Z M323.712,189.712 L353.79,154.611 L336.531,120.531 L349.558,120.531 L355.436,132.85 Q358.688,139.749 361.293,146.065 L381.22,120.531 L395.623,120.531 L366.567,155.507 L384.013,189.712 L370.986,189.712 L364.087,175.642 Q361.877,171.14 359.084,164.511 L338.49,189.712 L323.712,189.712 Z M411.777,107.566 L414.57,94.226 L426.306,94.226 L423.492,107.566 L411.777,107.566 Z M394.581,189.712 L409.026,120.531 L420.824,120.531 L406.358,189.712 L394.581,189.712 Z M426.764,163.469 Q426.764,143.209 438.666,129.911 Q448.504,118.968 464.471,118.968 Q476.977,118.968 484.627,126.784 Q492.276,134.6 492.276,147.899 Q492.276,159.822 487.461,170.077 Q482.647,180.332 473.746,185.814 Q464.867,191.275 455.028,191.275 Q446.941,191.275 440.333,187.836 Q433.726,184.376 430.245,178.06 Q426.764,171.723 426.764,163.469 Z M438.541,162.281 Q438.541,172.057 443.231,177.101 Q447.921,182.145 455.153,182.145 Q458.926,182.145 462.636,180.624 Q466.367,179.102 469.557,175.976 Q472.746,172.849 474.976,168.847 Q477.227,164.824 478.603,160.197 Q480.625,153.756 480.625,147.836 Q480.625,138.457 475.893,133.287 Q471.182,128.097 464.012,128.097 Q458.468,128.097 453.903,130.744 Q449.359,133.371 445.669,138.457 Q442.001,143.522 440.271,150.275 Q438.541,157.008 438.541,162.281 Z M498.78,189.712 L513.245,120.531 L525.043,120.531 L522.625,131.932 Q529.212,124.575 534.381,121.781 Q539.571,118.968 545.616,118.968 Q552.078,118.968 556.392,122.386 Q560.728,125.804 562.103,131.932 Q567.377,125.429 573.192,122.198 Q579.029,118.968 585.49,118.968 Q594.14,118.968 598.476,123.074 Q602.812,127.18 602.812,134.6 Q602.812,137.79 601.311,145.147 L591.994,189.712 L580.217,189.712 L589.722,143.98 Q590.951,138.373 590.951,135.976 Q590.951,132.579 588.804,130.64 Q586.658,128.681 582.76,128.681 Q577.465,128.681 571.983,131.87 Q566.522,135.059 563.5,140.249 Q560.478,145.418 558.185,156.174 L551.16,189.712 L539.363,189.712 L549.139,143.001 Q550.181,138.248 550.181,136.226 Q550.181,132.85 548.055,130.765 Q545.949,128.681 542.552,128.681 Q537.549,128.681 532.047,131.87 Q526.544,135.059 523.084,140.77 Q519.624,146.461 517.414,157.008 L510.577,189.712 L498.78,189.712 Z" fill="url(#ui_lk_dk_axiomFill)" fill-rule="evenodd"/>
+    <path d="M608.532,189.712 L608.532,94.226 L639.464,94.226 Q657.056,94.226 662.392,95.643 Q670.605,97.811 676.128,105.002 Q681.673,112.193 681.673,123.595 Q681.673,132.391 678.484,138.394 Q675.294,144.376 670.375,147.795 Q665.456,151.213 660.37,152.318 Q653.471,153.693 640.381,153.693 L627.812,153.693 L627.812,189.712 L608.532,189.712 Z M627.812,110.38 L627.812,137.477 L638.359,137.477 Q649.761,137.477 653.596,135.976 Q657.452,134.475 659.62,131.286 Q661.808,128.097 661.808,123.866 Q661.808,118.655 658.744,115.278 Q655.68,111.881 650.99,111.026 Q647.551,110.38 637.129,110.38 L627.812,110.38 Z M697.577,189.712 L697.577,94.226 L738.16,94.226 Q753.459,94.226 760.4,96.81 Q767.341,99.374 771.51,105.961 Q775.679,112.527 775.679,120.989 Q775.679,131.745 769.342,138.748 Q763.026,145.752 750.458,147.565 Q756.711,151.213 760.775,155.59 Q764.861,159.947 771.76,171.077 L783.433,189.712 L760.358,189.712 L746.435,168.93 Q738.993,157.8 736.263,154.902 Q733.532,152.005 730.468,150.921 Q727.404,149.837 720.755,149.837 L716.857,149.837 L716.857,189.712 L697.577,189.712 Z M716.857,134.6 L731.114,134.6 Q744.996,134.6 748.436,133.433 Q751.896,132.266 753.855,129.41 Q755.814,126.534 755.814,122.219 Q755.814,117.404 753.23,114.444 Q750.666,111.485 745.976,110.692 Q743.621,110.38 731.906,110.38 L716.857,110.38 L716.857,134.6 Z M793.271,189.712 L793.271,94.226 L812.551,94.226 L812.551,189.712 L793.271,189.712 Z M826.017,158.633 L844.776,156.82 Q846.485,166.262 851.655,170.702 Q856.824,175.121 865.62,175.121 Q874.937,175.121 879.648,171.181 Q884.379,167.242 884.379,161.968 Q884.379,158.571 882.399,156.195 Q880.419,153.818 875.458,152.068 Q872.082,150.879 860.034,147.899 Q844.526,144.043 838.273,138.457 Q829.477,130.557 829.477,119.238 Q829.477,111.943 833.604,105.586 Q837.752,99.228 845.526,95.914 Q853.322,92.6 864.328,92.6 Q882.295,92.6 891.383,100.479 Q900.471,108.358 900.929,121.51 L881.649,122.365 Q880.419,115.007 876.334,111.776 Q872.269,108.546 864.119,108.546 Q855.719,108.546 850.967,112.006 Q847.903,114.215 847.903,117.925 Q847.903,121.323 850.779,123.72 Q854.427,126.784 868.496,130.119 Q882.566,133.433 889.299,136.997 Q896.052,140.541 899.846,146.69 Q903.66,152.839 903.66,161.906 Q903.66,170.098 899.095,177.268 Q894.551,184.438 886.214,187.919 Q877.876,191.4 865.432,191.4 Q847.319,191.4 837.606,183.042 Q827.913,174.662 826.017,158.633 Z M919.626,189.712 L919.626,94.226 L948.495,94.226 L965.816,159.363 L982.95,94.226 L1011.861,94.226 L1011.861,189.712 L993.956,189.712 L993.956,114.549 L974.988,189.712 L956.437,189.712 L937.552,114.549 L937.552,189.712 L919.626,189.712 Z" fill="url(#ui_lk_dk_prismFill)" fill-rule="evenodd"/>
+  </g>
+</svg>
