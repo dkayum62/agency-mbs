@@ -1,0 +1,42 @@
+name: "Prism Platform Demo, Advisory & Institutional Book Licensing"
+description: "Schedule a Prism platform walkthrough, independent model-validation / valuation advisory call, or multi-seat Desk Pack order."
+title: "[Institutional Inquiry] "
+labels: ["institutional-inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to request an executive demonstration of the **`Prism`** Agency MBS, REMIC & MSR platform, discuss independent model-risk validation (`SR 26-2` / `PRA SS1/23` / `FHFA AB 2017-03`) or litigation advisory, or arrange multi-seat **Volume I & II** Desk Packs. *(Note: Because GitHub issues are public, please share only general organizational contact details below so we can follow up privately via email.)*
+  - type: input
+    id: name_title
+    attributes:
+      label: "Name & Title"
+      placeholder: "e.g., Managing Director, Head of Agency MBS Risk"
+    validations:
+      required: true
+  - type: input
+    id: organization
+    attributes:
+      label: "Firm / Institution"
+      placeholder: "e.g., Commercial Bank / Mortgage REIT / Servicer / Asset Manager"
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: "Primary Inquiry Track"
+      options:
+        - "Prism Enterprise Platform Demonstration & Licensing"
+        - "Multi-Seat Desk Pack / Enterprise Site License (Volumes I & II)"
+        - "Independent Model Validation & Benchmarking (SR 26-2 / PRA SS1/23 / MAR32)"
+        - "Portfolio, REMIC, or MSR Valuation & Accounting Advisory (ASC 860-50 / 310-20)"
+        - "Structured-Mortgage Litigation / Expert Advisory"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Brief Scope & Preferred Follow-Up Channel"
+      placeholder: "Briefly describe your focus area (e.g., UMBS/GNMA spec pools, FNR/GNR REMICs, MSR hedging) and best business contact channel."
+    validations:
+      required: true

@@ -1,0 +1,49 @@
+name: "Companion Python & Jupyter Lab Access Request"
+description: "For verified readers of Volumes I / II and university instructors requesting read access to the private 8-notebook companion lab repository."
+title: "[Lab Access] "
+labels: ["lab-access"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your interest in the **8 Companion Python & Jupyter Labs** (`agency-mbs-companion-labs`) accompanying *Agency MBS* **Volumes I & II** by Donald A Kayum, MA(Oxon) ACA. Complete the fields below to request read-only collaborator access on GitHub.
+  - type: input
+    id: full_name
+    attributes:
+      label: "Full Name"
+      placeholder: "e.g., Jane Doe"
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: "Institution / University / Firm"
+      placeholder: "e.g., Imperial College Business School / Bank Treasury Desk"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: "Primary Role"
+      options:
+        - "Book Reader (Volume I / Volume II)"
+        - "University Professor / MFE Instructor (Course Adoption)"
+        - "Graduate / PhD Student"
+        - "Institutional Practitioner (Trading / Risk / ALM / MSR / MRM)"
+    validations:
+      required: true
+  - type: input
+    id: github_handle
+    attributes:
+      label: "GitHub Username to Invite"
+      description: "The exact GitHub handle that should receive read access to the private lab repository."
+      placeholder: "e.g., @janedoe"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Course / Edition / Context (Optional)"
+      placeholder: "e.g., Hardcover Volume I reader, or evaluating for Spring MFE Fixed Income seminar."
+    validations:
+      required: false

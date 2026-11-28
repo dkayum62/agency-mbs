@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: "Agency MBS: Two-Volume Quantitative Series & Prism Platform Portal"
+message: "To cite the Agency MBS two-volume reference series, please use the bibliographic entries below."
+type: software
+authors:
+  - family-names: "Kayum"
+    given-names: "Donald A"
+version: 1.0.0
+date-released: "2026-11-28"
+repository-code: "https://github.com/dkayum62/agency-mbs"
+url: "https://dkayum62.github.io/agency-mbs/"
+keywords:
+  - agency-mbs
+  - mortgage-backed-securities
+  - quantitative-finance
+  - sofr
+  - oas
+  - remic
+  - cmo
+  - mortgage-servicing-rights
+references:
+  - type: book
+    title: "Agency MBS: Markets, Modeling, Valuation, and Risk: From Borrower Behavior to Portfolio Risk"
+    authors:
+      - family-names: "Kayum"
+        given-names: "Donald A"
+    year: 2026
+    isbn: "978-1-0656364-0-3"
+    publisher:
+      name: "Don Kayum"
+      city: "London"
+      country: "GB"
+  - type: book
+    title: "Agency MBS: Convexity on the Desk: Pricing, Risk, and P&L Attribution Across Pass-Throughs, CMOs, IO/POs, and MSRs"
+    authors:
+      - family-names: "Kayum"
+        given-names: "Donald A"
+    year: 2026
+    isbn: "978-1-0656364-3-4"
+    publisher:
+      name: "Don Kayum"
+      city: "London"
+      country: "GB"
