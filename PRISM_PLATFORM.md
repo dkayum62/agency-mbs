@@ -2,7 +2,7 @@
   <img src="assets/axiomprism_3d_hero.png" alt="axiomPRISM Institutional Agency MBS, REMIC & MSR Platform" width="78%" />
 </p>
 
-# `axiomPRISM` — Institutional Agency MBS, REMIC & MSR Valuation and Risk Platform
+# `axiomPRISM™` — Institutional Agency MBS, REMIC & MSR Valuation and Risk Platform
 
 **Enterprise Software Licensing & Independent Quantitative Advisory · By Donald A Kayum, MA(Oxon) ACA**
 
@@ -12,7 +12,7 @@
 
 While **Volumes I & II** establish the complete mathematical and desk-execution framework—and the private companion labs illustrate core equations on small synthetic cohorts—running an active **Agency MBS trading desk, bank `ALM` / Treasury book, mortgage REIT, `MSR` servicing portfolio, or `SR 26-2` / `PRA SS1/23` model-validation program** requires industrial throughput, live security coverage, and auditable governance.
 
-**`axiomPRISM`** is the commercial institutional valuation, structuring, and risk platform built directly on the unified post-LIBOR architecture of *Volumes I & II*.
+**`axiomPRISM™`** is the commercial institutional valuation, structuring, and risk platform built directly on the unified post-LIBOR architecture of *Volumes I & II*.
 
 ---
 

@@ -14,7 +14,7 @@
 
 ---
 
-## Official Portal: *Agency MBS* (Volumes I & II) & The `axiomPRISM` Platform
+## Official Portal: *Agency MBS* (Volumes I & II) & The `axiomPRISM™` Platform
 
 Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the official public portal for a unified **three-tier quantitative fixed-income ecosystem** spanning U.S. Single-Family Agency Pass-Throughs (`UMBS`, `FNMA`, `FHLMC`, `GNMA I & II`), Specified Pools, `IO`/`PO` Strips, Three-Agency `CMO`/`REMIC` Waterfalls, and Mortgage Servicing Rights (`MSRs`):
 
@@ -22,7 +22,7 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 | :--- | :--- | :--- |
 | **Tier 1 · Companion Python Labs** | **8 Verified-Access Jupyter Notebooks + [12-Week Syllabus](SYLLABUS.md)** | **Controlled Reader & Faculty Access:** Self-contained `NumPy` / `SciPy` labs illustrating core mathematical laws across Volumes I & II. **[Request Access →](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)** |
 | **Tier 2 · Two-Volume Reference** | ***Agency MBS* — Volumes I & II** *(`46` Chapters · `584` Print pp. · `55` Vector Figures)* | **Print Hardcover / Paperback & Team Digital Packs:** Complete post-LIBOR theory, behavioral physics, prospectus `REMIC`s, `GAAP`/`FFIEC`/`MAR32` governance & `MSR` hedging. **[Explore All 46 Chapters →](BOOK_CONTENTS.md)** |
-| **Tier 3 · Enterprise Platform** | **[`axiomPRISM` Institutional Suite & Advisory](PRISM_PLATFORM.md)** | **Commercial License & Independent Advisory:** Production `CUSIP` pass-throughs/wrappers/`ARMs`, three-agency `FNR`/`FHR`/`GNR` `REMIC` studio, daily Explain, loan-tape `MSR`s & `SR 26-2` / `SS1/23` validation. **[Request Briefing →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)** |
+| **Tier 3 · Enterprise Platform** | **[`axiomPRISM™` Institutional Suite & Advisory](PRISM_PLATFORM.md)** | **Commercial License & Independent Advisory:** Production `CUSIP` pass-throughs/wrappers/`ARMs`, three-agency `FNR`/`FHR`/`GNR` `REMIC` studio, daily Explain, loan-tape `MSR`s & `SR 26-2` / `SS1/23` validation. **[Request Briefing →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)** |
 
 ---
 
