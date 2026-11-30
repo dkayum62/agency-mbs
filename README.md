@@ -5,6 +5,7 @@
 <br/>
 
 [![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20axiomPRISM%20Showcase-C9A24B?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
+[![Order Volume I on Amazon UK](https://img.shields.io/badge/Amazon%20UK-Order%20Volume%20I-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.co.uk/dp/1065636415)
 [![46 Chapters](https://img.shields.io/badge/Two--Volume%20Set-46%20Chapters%20%C2%B7%20584%20pp.-0C1D36?style=for-the-badge)](BOOK_CONTENTS.md)
 [![axiomPRISM Platform](https://img.shields.io/badge/Enterprise%20Suite-axiomPRISM%20Platform%20%26%20Advisory-A63827?style=for-the-badge)](PRISM_PLATFORM.md)
 [![Request Lab Access](https://img.shields.io/badge/Companion%20Labs-Request%20Reader%20%2F%20Faculty%20Access-1B6B5A?style=for-the-badge)](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
@@ -47,9 +48,9 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 ***Agency MBS: Markets, Modeling, Valuation, and Risk***  
 *From Borrower Behavior to Portfolio Risk*
 - **Scope:** `27` Chapters · `5` Appendices · `376` Print pp. (`7.0 × 10.0 in`)
-- **Hardcover ISBN-13:** `978-1-0656364-0-3`
-- **Paperback ISBN-13:** `978-1-0656364-1-0`
-- **Digital ISBN-13:** `978-1-0656364-2-7`
+- **Hardcover ISBN-13:** `978-1-0656364-0-3` ([Amazon UK](https://www.amazon.co.uk/dp/1065636407))
+- **Paperback ISBN-13:** `978-1-0656364-1-0` ([Amazon UK](https://www.amazon.co.uk/dp/1065636415))
+- **Digital / Kindle:** `978-1-0656364-2-7` ([Kindle Edition `B0H6LZPSTT`](https://www.amazon.co.uk/dp/B0H6LZPSTT))
 - **Highlights:** `UMBS`/`GNMA` calendars & float · `SOFR` `OIS` stripping & `3F Displaced BGM` · Equity/`PMI`/`MIP` (`HUD ML 2023-05`) · Monotone prepayment lattices, jump `PIDE`s & Empirical Bayes · `Supers`/`Platinums`, `SOFR ARMs` & `5`-state `EBO`s · $\mathbb{P}\to\mathbb{Q}$ `OAS` calibration · `REMIC` algebra · `SR 26-2`, `MAR32`, `ASC 310-20`, `Basel III 250% RWA` & Euler `RAROC`.
 
 </td>

@@ -10,7 +10,7 @@
 
 ## Volume I — *Agency MBS: Markets, Modeling, Valuation, and Risk*
 *From Borrower Behavior to Portfolio Risk* (`376` Print pp. · `27` Chapters · `5` Appendices)  
-**ISBN-13:** `978-1-0656364-0-3` (Hardcover) · `978-1-0656364-1-0` (Paperback) · `978-1-0656364-2-7` (Digital PDF)
+**ISBN-13:** `978-1-0656364-0-3` ([Hardcover](https://www.amazon.co.uk/dp/1065636407)) · `978-1-0656364-1-0` ([Paperback](https://www.amazon.co.uk/dp/1065636415)) · `978-1-0656364-2-7` ([Kindle `B0H6LZPSTT`](https://www.amazon.co.uk/dp/B0H6LZPSTT))
 
 | Part | Chapters & Core Coverage | Scope Note |
 | :--- | :--- | :--- |
