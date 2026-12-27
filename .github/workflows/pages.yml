@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Verify Zero Source Code, Notebooks, Data, or Proprietary Tokens
+      - name: Verify Zero Leaks, Clean UTF-8, Valid JSON-LD/Sitemap & Asset Links
         run: python scripts/verify_storefront_no_code.py
 
   deploy_pages:
@@ -39,8 +39,9 @@ jobs:
       - name: Stage static site bundle
         run: |
           mkdir -p _site/assets
-          cp docs/index.html docs/robots.txt docs/sitemap.xml _site/
+          cp docs/index.html docs/404.html docs/robots.txt docs/sitemap.xml _site/
           cp assets/*.png assets/*.svg _site/assets/
+          ls -la _site _site/assets
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

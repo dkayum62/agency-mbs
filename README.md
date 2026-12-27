@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/hero_books_and_prism_banner.png" alt="Agency MBS Volumes I & II and axiomPRISM Institutional Platform — Donald A Kayum, MA(Oxon) ACA" width="100%" />
+<img src="assets/hero_books_and_prism_banner.png" alt="Agency MBS Volumes I & II and axiomPRISM 2.0.0 Institutional Platform — Donald A Kayum, MA(Oxon) ACA" width="100%" />
 
 <br/>
 
-[![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20axiomPRISM%20Showcase-C9A24B?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
+[![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20axiomPRISM%202.0.0-C9A24B?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
 [![Order Volume I on Amazon UK](https://img.shields.io/badge/Amazon%20UK-Order%20Volume%20I-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.co.uk/dp/1065636415)
 [![46 Chapters](https://img.shields.io/badge/Two--Volume%20Set-46%20Chapters%20%C2%B7%20584%20pp.-0C1D36?style=for-the-badge)](BOOK_CONTENTS.md)
-[![axiomPRISM Platform](https://img.shields.io/badge/Enterprise%20Suite-axiomPRISM%20Platform%20%26%20Advisory-A63827?style=for-the-badge)](PRISM_PLATFORM.md)
+[![axiomPRISM 2.0.0](https://img.shields.io/badge/Enterprise%20Suite-axiomPRISM%202.0.0%20%C2%B7%20MSR%20v2.3-A63827?style=for-the-badge)](PRISM_PLATFORM.md)
 [![Request Lab Access](https://img.shields.io/badge/Companion%20Labs-Request%20Reader%20%2F%20Faculty%20Access-1B6B5A?style=for-the-badge)](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
 [![12-Week Syllabus](https://img.shields.io/badge/MFE%20%26%20Desk%20Course-12--Week%20Syllabus-1E416E?style=for-the-badge)](SYLLABUS.md)
 
@@ -15,15 +15,28 @@
 
 ---
 
-## Official Portal: *Agency MBS* (Volumes I & II) & The `axiomPRISM™` Platform
+## Official Portal: *Agency MBS* (Volumes I & II) & The `axiomPRISM™ 2.0.0` Platform
 
-Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the official public portal for a unified **three-tier quantitative fixed-income ecosystem** spanning U.S. Single-Family Agency Pass-Throughs (`UMBS`, `FNMA`, `FHLMC`, `GNMA I & II`), Specified Pools, `IO`/`PO` Strips, Three-Agency `CMO`/`REMIC` Waterfalls, and Mortgage Servicing Rights (`MSRs`):
+Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the official public portal for a unified **three-tier quantitative fixed-income ecosystem** spanning U.S. Single-Family Agency Pass-Throughs (`UMBS`, `FNMA`, `FHLMC`, `GNMA I & II`), Specified Pools, `IO`/`PO` Strips, Three-Agency `CMO`/`REMIC` Waterfalls, Hybrid Interest Rate Derivatives (`IRD`), and Mortgage Servicing Rights (`MSRs`):
 
 | Tier | Offering | Access & Audience |
 | :--- | :--- | :--- |
 | **Tier 1 · Companion Python Labs** | **8 Verified-Access Jupyter Notebooks + [12-Week Syllabus](SYLLABUS.md)** | **Controlled Reader & Faculty Access:** Self-contained `NumPy` / `SciPy` labs illustrating core mathematical laws across Volumes I & II. **[Request Access →](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)** |
-| **Tier 2 · Two-Volume Reference** | ***Agency MBS* — Volumes I & II** *(`46` Chapters · `584` Print pp. · `55` Vector Figures)* | **Print Hardcover / Paperback & Team Digital Packs:** Complete post-LIBOR theory, behavioral physics, prospectus `REMIC`s, `GAAP`/`FFIEC`/`MAR32` governance & `MSR` hedging. **[Explore All 46 Chapters →](BOOK_CONTENTS.md)** |
-| **Tier 3 · Enterprise Platform** | **[`axiomPRISM™` Institutional Suite & Advisory](PRISM_PLATFORM.md)** | **Commercial License & Independent Advisory:** Production `CUSIP` pass-throughs/wrappers/`ARMs`, three-agency `FNR`/`FHR`/`GNR` `REMIC` studio, daily Explain, loan-tape `MSR`s & `SR 26-2` / `SS1/23` validation. **[Request Briefing →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)** |
+| **Tier 2 · Two-Volume Reference** | ***Agency MBS* — Volumes I & II** *(`46` Chapters · `584` Print pp. · `55` Vector Figures)* | **Print Hardcover / Paperback, Kindle & Team Digital Packs:** Complete post-LIBOR theory, behavioral physics, prospectus `REMIC`s, `GAAP`/`FFIEC`/`MAR32` governance & `MSR` hedging. **[Explore All 46 Chapters →](BOOK_CONTENTS.md)** |
+| **Tier 3 · Enterprise Platform** | **[`axiomPRISM™ 2.0.0` Eight-Desk Suite & Advisory](PRISM_PLATFORM.md)** | **Commercial License & Independent Advisory:** Eight live desks covering `CUSIP` pass-throughs/wrappers/`ARMs`, `1,385+` real `FNR`/`FHR`/`GNR` `REMIC` trusts (`348k+` tranches), `MSR v2.3` + `SABR` PDE hedging, 5-layer pricing uncertainty, and `SR 11-7` / `SR 26-2` / `SS1/23` validation. **[Request Briefing →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)** |
+
+---
+
+## What's New in `axiomPRISM™ 2.0.0` (December 2026 Release)
+
+<p align="center">
+  <img src="assets/showcase_v200_platform_benchmarks.png" alt="axiomPRISM 2.0.0 Out-of-Sample Prepayment Validation and MSR v2.3 T+1 Cash VM Frontier" width="100%" />
+</p>
+
+- **Clean-Room 4-Channel Loan-Level Prepayments & Multi-Moment Quadrature:** Separates Voluntary Refinancing, Turnover, Curtailment, and Involuntary `EBO` buyouts with deterministic business closing-day scaling and 6-week rate-lock lag physics—winning **`9 / 9` blind 18-month out-of-sample sleeves** (`59.8%` 4-channel OOT $R^2$, `2.18%` `>= 6M` survival MAE, `0` monotonicity violations across `−400..+400 bps`).
+- **Smooth $C^2$ Risk-Neutral Calibration & 5-Layer Pricing Uncertainty:** Orthogonal smooth S-curves and $C^2$ Gaussian-process parameter allocation deliver `0.9883` unseen holdout price $R^2$ (`0.498y` OAD MAE, `N = 1,224`), wrapped in coupled CIR prepayment volatility, a positive-weight 7-point Unscented Transform, strictly non-negative skew-aware Entropic `MRVA` (`ASC 820` / `CRR AVA`), and zero-double-counting 4-bucket OAS attribution.
+- **Institutional `MSR v2.3` & Hybrid QuantLib/Numba IRD Engine:** Canonical `GSE` vs. `GNMA` and Non-Judicial vs. Judicial servicing physics with exact `$0.000M` 240-month parity across Mark-to-Market and Commercial Bulk / `ESS` / Co-Issue Acquisition Pro Forma, `91/91` butterfly-free Pure Normal `SABR (β = 0)` PDE skew (`0.35 bp` RMSE), Global Regularized RFR Caplet Strip (`1.03 bp`), non-linear `T+1` Cash VM liquidity trap analysis (`$0` selloff VM on long options), and a Two-Sided Enterprise Survival Matrix (`Basel III` `25%` CET1 cliff + `GNMA APM 22-09` `6%` RBCR).
+- **Closed-Loop MRM Surveillance & Eight-Desk Production Architecture:** Eight integrated desks (`TBA`, `REMIC Trading`, `REMIC Structuring`, `MSR v2.3`, `Portfolio ALM`, `Quant Lab`, `MRM Governance`, `Model Eval`) verified with 6-sleeve Bayesian Online Changepoint Detection (`BOCPD`), 3-month localized drift gating, `−38.5%` proper `CRPS` reduction (`89.4%` nominal 90% coverage), and `FRTB MAR32` Hybrid Historical VaR/ES.
 
 ---
 
@@ -34,7 +47,7 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 </p>
 
 - **Left (`Lab 03` · Vol. I Ch. 9–11 & Ch. 24):** Unconstrained decision trees (`XGBoost` / random forests) fit piecewise-constant leaves with zero slope inside leaves and discontinuous jumps at split thresholds—corrupting finite-difference Option-Adjusted Convexity (`OAC`) and failing Basel `FRTB MAR32` P&L Attribution (`PLA`) gates. Shape-constrained monotone surfaces restore clean institutional Greeks.
-- **Right (`Lab 07` · Vol. I Ch. 21–23 & Vol. II Ch. 8–12):** Agency `REMIC` waterfalls slice timing and caplet optionality across `PAC`, `Support`, `Z`, `SOFR Floater`, and `Inverse IO` habitats while conserving `100%` of monthly collateral principal, interest, and arbitrage-free market value (`< 1e-13`).
+- **Right (`Lab 07` · Vol. I Ch. 21–23 & Vol. II Ch. 8–12):** Agency `REMIC` waterfalls slice timing and caplet optionality across `PAC`, `Support`, `Z`, `SOFR Floater`, and `Inverse IO` habitats while conserving `100%` of monthly collateral principal, interest, and arbitrage-free market value (`< 1e-10` in production, `< 1e-13` in synthetic lab benchmarks).
 
 ---
 
@@ -93,16 +106,16 @@ Verified book readers, university `MFE` / quantitative-finance instructors, and 
 
 ---
 
-## Institutional Production & Advisory: The `axiomPRISM` Platform
+## Institutional Production & Advisory: The `axiomPRISM™ 2.0.0` Platform
 
 <p align="center">
   <img src="assets/axiomprism_3d_hero.png" alt="axiomPRISM 3D Hexagonal Lattice-Crystal Refracting Agency MBS Analytics" width="76%" />
 </p>
 
-For trading desks, bank `ALM` / Treasury groups, mortgage REITs, `MSR` servicers, and `SR 26-2` / `PRA SS1/23` / `FHFA AB 2017-03` validation teams requiring live `CUSIP` stacks, automated `FNR`/`FHR`/`GNR` prospectus `REMIC` waterfalls, sub-second risk cubes, or loan-level `MSR` & `GAAP` analytics:
+For trading desks, bank `ALM` / Treasury groups, mortgage REITs, `MSR` servicers, and `SR 11-7` / `SR 26-2` / `PRA SS1/23` / `FHFA AB 2017-03` validation teams requiring live `CUSIP` stacks, automated `FNR`/`FHR`/`GNR` prospectus `REMIC` waterfalls, sub-5ms pathwise sensitivities, `MSR v2.3` + `SABR` PDE option hedging, or closed-loop MRM governance:
 
-- **Explore `axiomPRISM` Capabilities & Governance:** **[PRISM_PLATFORM.md](PRISM_PLATFORM.md)**
-- **Schedule an `axiomPRISM` Demo, Advisory Briefing, or Multi-Seat Book License:** **[Open Institutional Inquiry →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)**
+- **Explore `axiomPRISM™ 2.0.0` Capabilities & Eight-Desk Architecture:** **[PRISM_PLATFORM.md](PRISM_PLATFORM.md)**
+- **Schedule an `axiomPRISM™ 2.0.0` Demo, Advisory Briefing, or Multi-Seat Book License:** **[Open Institutional Inquiry →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)**
 
 ---
 

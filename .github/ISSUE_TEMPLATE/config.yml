@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "Explore axiomPRISM Platform & Advisory Overview"
+  - name: "Explore axiomPRISM™ 2.0.0 Platform & Advisory Overview"
     url: "https://github.com/dkayum62/agency-mbs/blob/main/PRISM_PLATFORM.md"
-    about: "Review full Agency MBS, REMIC, Risk & Single-Family MSR platform capabilities before submitting an inquiry."
+    about: "Review the eight-desk Agency MBS, REMIC, Hybrid IRD/SABR, MSR v2.3 & MRM platform capabilities before submitting an inquiry."
   - name: "Browse 46-Chapter Book Contents (Volumes I & II)"
     url: "https://github.com/dkayum62/agency-mbs/blob/main/BOOK_CONTENTS.md"
-    about: "Inspect the complete chapter-by-chapter reference coverage and institutional desk-pack tiers."
+    about: "Inspect the complete chapter-by-chapter reference coverage, Amazon UK links, and institutional desk-pack tiers."
+  - name: "Visit Interactive Portal Website (dkayum62.github.io/agency-mbs)"
+    url: "https://dkayum62.github.io/agency-mbs/"
+    about: "Explore the interactive eight-desk showcase, December 2026 validation benchmarks, and Volume I & II overview."

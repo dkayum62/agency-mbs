@@ -6,14 +6,17 @@
   <meta name="google-site-verification" content="Ulg_53328xIgM_qkWx0XlYUZbjeCT2Fq5sZkoaSURrQ" />
   <link rel="canonical" href="https://dkayum62.github.io/agency-mbs/" />
   <link rel="icon" type="image/png" href="assets/axiomprism_favicon_64.png" />
-  <title>Agency MBS Books &amp; axiomPRISM Platform — Donald A Kayum, MA(Oxon) ACA</title>
-  <meta name="description" content="Official portal for Agency MBS: Markets, Modeling, Valuation, and Risk (Vol. I), Agency MBS: Convexity on the Desk (Vol. II), controlled-access Python/Jupyter companion labs, and the axiomPRISM institutional Agency MBS, REMIC &amp; MSR platform by Donald A Kayum." />
-  <meta property="og:title" content="Agency MBS (Volumes I &amp; II) &amp; axiomPRISM Institutional Platform — Donald A Kayum" />
-  <meta property="og:description" content="46 Chapters · 584 Pages · Controlled-Access Companion Python Labs · axiomPRISM Enterprise Agency MBS, REMIC &amp; MSR Suite." />
+  <title>Agency MBS Books &amp; axiomPRISM™ 2.0.0 Platform — Donald A Kayum, MA(Oxon) ACA</title>
+  <meta name="description" content="Official portal for Agency MBS: Markets, Modeling, Valuation, and Risk (Vol. I), Agency MBS: Convexity on the Desk (Vol. II), controlled-access Python/Jupyter companion labs, and the axiomPRISM™ 2.0.0 eight-desk institutional Agency MBS, REMIC, Hybrid IRD &amp; MSR valuation and governance platform by Donald A Kayum." />
+  <meta property="og:title" content="Agency MBS (Volumes I &amp; II) &amp; axiomPRISM™ 2.0.0 Institutional Platform — Donald A Kayum" />
+  <meta property="og:description" content="46 Chapters · 584 Pages · 8-Desk axiomPRISM™ 2.0.0 &amp; MSR v2.3 Platform · 9/9 OOT Sleeve Wins · 0.35 bp SABR PDE · 348k+ Agency REMIC Tranches · Controlled-Access Companion Python Labs." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://dkayum62.github.io/agency-mbs/" />
   <meta property="og:image" content="https://dkayum62.github.io/agency-mbs/assets/social_preview_1280x640.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Agency MBS (Volumes I &amp; II) &amp; axiomPRISM™ 2.0.0 Platform — Donald A Kayum" />
+  <meta name="twitter:description" content="Post-LIBOR Agency MBS Volumes I &amp; II (584 pp.), controlled-access Python labs, and the eight-desk axiomPRISM™ 2.0.0 valuation, REMIC, MSR v2.3 &amp; MRM governance suite." />
+  <meta name="twitter:image" content="https://dkayum62.github.io/agency-mbs/assets/social_preview_1280x640.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -25,6 +28,11 @@
         "numberOfPages": 376,
         "bookEdition": "First Edition",
         "datePublished": "2026",
+        "url": "https://www.amazon.co.uk/dp/1065636407",
+        "sameAs": [
+          "https://www.amazon.co.uk/dp/1065636415",
+          "https://www.amazon.co.uk/dp/B0H6LZPSTT"
+        ],
         "author": { "@type": "Person", "name": "Donald A Kayum", "honorificSuffix": "MA(Oxon) ACA" }
       },
       {
@@ -38,9 +46,21 @@
       },
       {
         "@type": "SoftwareApplication",
-        "name": "axiomPRISM Institutional Agency MBS, REMIC & MSR Platform",
+        "name": "axiomPRISM™ 2.0.0 Institutional Agency MBS, REMIC & MSR Platform",
+        "softwareVersion": "2.0.0",
+        "dateModified": "2026-12-27",
         "applicationCategory": "FinanceApplication",
-        "creator": { "@type": "Person", "name": "Donald A Kayum" }
+        "operatingSystem": "Cross-Platform",
+        "url": "https://dkayum62.github.io/agency-mbs/",
+        "featureList": [
+          "Eight-Desk Institutional Agency MBS, REMIC, Portfolio ALM, MSR & MRM Architecture",
+          "Clean-Room 4-Channel Loan-Level Competing Hazards & Multi-Moment Quadrature",
+          "Smooth C2 Risk-Neutral Calibration & 5-Layer Pricing Uncertainty with Entropic MRVA",
+          "Three-Agency Prospectus REMIC Stack (1,385+ Deals, 348,000+ Tranches, <1e-10 Conservation)",
+          "MSR v2.3 GSE/GNMA Engine, Pure Normal SABR (beta=0) PDE & T+1 Cash VM Liquidity Trap",
+          "Multi-Sleeve BOCPD Surveillance, Proper Scoring (CRPS/PIT) & FRTB MAR32 Hybrid HVaR"
+        ],
+        "creator": { "@type": "Person", "name": "Donald A Kayum", "honorificSuffix": "MA(Oxon) ACA" }
       }
     ]
   }
@@ -48,134 +68,904 @@
   <style>
     :root {
       --navy: #0c1d36;
-      --navy-deep: #081427;
+      --navy-deep: #071223;
+      --navy-mid: #132c50;
       --crimson: #a63827;
+      --crimson-dark: #882c1e;
       --gold: #c9a24b;
+      --gold-soft: #f5ebd1;
       --teal: #1b6b5a;
+      --violet: #5b21b6;
       --ivory: #f8f6f0;
+      --slate-bg: #eef2f7;
       --ink: #182232;
       --muted: #52627a;
       --card: #ffffff;
       --border: #dde3ec;
     }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: var(--ink); background: var(--ivory); line-height: 1.6; }
-    .hero { background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 62%, #132c50 100%); color: #f7f4ec; border-bottom: 3px solid var(--gold); padding: 3.2rem 1.5rem 3.5rem; }
-    .container { max-width: 1120px; margin: 0 auto; }
-    .brand-lockup { height: 50px; width: auto; max-width: 100%; display: block; margin-bottom: 0.9rem; }
-    .eyebrow { font-family: system-ui, -apple-system, sans-serif; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.76rem; color: var(--gold); font-weight: 700; margin-bottom: 0.6rem; }
-    h1 { font-size: 2.35rem; line-height: 1.18; margin: 0 0 0.8rem; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--ivory);
+      line-height: 1.62;
+    }
+    a { color: var(--navy); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+      font-size: 0.86em;
+      background: #edf2f7;
+      color: #0f2544;
+      padding: 0.12rem 0.34rem;
+      border-radius: 4px;
+    }
+
+    /* Sticky Glass Navigation */
+    .topnav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(7, 18, 35, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(201, 162, 75, 0.35);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .topnav-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0.7rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.96rem;
+      letter-spacing: 0.01em;
+    }
+    .nav-brand img { height: 28px; width: auto; display: block; }
+    .ver-pill {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy-deep);
+      background: var(--gold);
+      padding: 0.18rem 0.5rem;
+      border-radius: 999px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #d5dfec;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      transition: color 0.15s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--crimson);
+      color: #ffffff !important;
+      padding: 0.42rem 0.88rem;
+      border-radius: 5px;
+    }
+    .nav-cta:hover { background: var(--crimson-dark); color: #ffffff !important; }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 82% 18%, rgba(201, 162, 75, 0.14), transparent 44%),
+                  linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 58%, var(--navy-mid) 100%);
+      color: #f7f4ec;
+      border-bottom: 3px solid var(--gold);
+      padding: 3rem 1.5rem 3.4rem;
+    }
+    .container { max-width: 1140px; margin: 0 auto; }
+    .hero-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 1rem;
+    }
+    .brand-lockup { height: 48px; width: auto; max-width: 100%; display: block; }
+    .release-badge {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fde68a;
+      background: rgba(201, 162, 75, 0.14);
+      border: 1px solid rgba(201, 162, 75, 0.45);
+      padding: 0.35rem 0.78rem;
+      border-radius: 999px;
+    }
+    .eyebrow {
+      font-family: system-ui, -apple-system, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.75rem;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 0.55rem;
+    }
+    h1 { font-size: clamp(1.9rem, 3.3vw, 2.55rem); line-height: 1.16; margin: 0 0 0.85rem; }
     .axiom-inline { font-family: system-ui, -apple-system, sans-serif; font-style: italic; font-weight: 400; color: #7dd3fc; }
     .prism-inline { font-family: system-ui, -apple-system, sans-serif; font-weight: 800; color: #ffffff; letter-spacing: 0.02em; }
-    .subtitle { font-size: 1.12rem; color: #d5dfec; max-width: 820px; margin-bottom: 1.6rem; }
-    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.3rem; }
-    .btn { font-family: system-ui, -apple-system, sans-serif; display: inline-block; padding: 0.7rem 1.25rem; border-radius: 5px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .subtitle { font-size: 1.09rem; color: #d5dfec; max-width: 860px; margin-bottom: 1.4rem; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.1rem; }
+    .btn {
+      font-family: system-ui, -apple-system, sans-serif;
+      display: inline-block;
+      padding: 0.68rem 1.2rem;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: transform 0.12s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
     .btn-gold { background: var(--gold); color: var(--navy-deep); }
     .btn-crimson { background: var(--crimson); color: #fff; }
     .btn-outline { border: 1px solid #8ea7c7; color: #f7f4ec; }
-    .hero-banner { width: 100%; border-radius: 8px; border: 1px solid rgba(201,162,75,0.45); box-shadow: 0 18px 42px rgba(0,0,0,0.42); margin-top: 1.8rem; }
-    section { padding: 3rem 1.5rem; }
-    h2 { color: var(--navy); font-size: 1.7rem; border-bottom: 2px solid var(--gold); padding-bottom: 0.4rem; margin-top: 0; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.6rem; }
-    .card { background: var(--card); border: 1px solid var(--border); border-top: 4px solid var(--navy); border-radius: 6px; padding: 1.4rem; box-shadow: 0 4px 14px rgba(12,29,54,0.05); }
+    .btn-navy-outline { border: 1px solid var(--navy); color: var(--navy); background: transparent; }
+
+    /* KPI Proof Strip */
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 0.85rem;
+      margin-top: 1.8rem;
+    }
+    .kpi-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(201, 162, 75, 0.30);
+      border-radius: 7px;
+      padding: 0.85rem 1rem;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .kpi-label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #b7c8de;
+      font-weight: 700;
+    }
+    .kpi-val {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0.18rem 0 0.12rem;
+    }
+    .kpi-sub { font-size: 0.76rem; color: #d5dfec; }
+
+    .hero-banner {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid rgba(201, 162, 75, 0.45);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.44);
+      margin-top: 1.7rem;
+      display: block;
+    }
+
+    /* Sections & Layout */
+    section { padding: 3.1rem 1.5rem; scroll-margin-top: 84px; }
+    section.alt { background: var(--slate-bg); }
+    section.dark-band {
+      background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 100%);
+      color: #edf2f7;
+    }
+    h2 {
+      color: var(--navy);
+      font-size: 1.72rem;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 0.42rem;
+      margin: 0 0 0.6rem;
+    }
+    .dark-band h2 { color: #ffffff; }
+    .section-lead {
+      color: var(--muted);
+      max-width: 840px;
+      margin: 0 0 1.6rem;
+      font-size: 1.02rem;
+    }
+    .dark-band .section-lead { color: #c7d6e9; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.35rem; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
+      border-radius: 7px;
+      padding: 1.35rem 1.45rem;
+      box-shadow: 0 4px 16px rgba(12, 29, 54, 0.05);
+    }
     .card.prism { border-top-color: var(--crimson); }
     .card.labs { border-top-color: var(--teal); }
-    .card h3 { margin-top: 0; color: var(--navy); font-size: 1.2rem; }
+    .card.gold { border-top-color: var(--gold); }
+    .card.violet { border-top-color: var(--violet); }
+    .card h3 { margin: 0 0 0.55rem; color: var(--navy); font-size: 1.18rem; }
+    .card p { margin: 0.45rem 0; }
+
+    .tag-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
+    .tag {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: #edf2f7;
+      border: 1px solid #d4dde8;
+      padding: 0.18rem 0.52rem;
+      border-radius: 4px;
+    }
+
+    /* Interactive 8-Desk Architecture Explorer */
+    .desk-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.65rem;
+      margin-bottom: 1.3rem;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .desk-tab {
+      text-align: left;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(142, 167, 199, 0.30);
+      border-radius: 6px;
+      padding: 0.75rem 0.9rem;
+      color: #d5dfec;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .desk-tab:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: var(--gold);
+    }
+    .desk-tab.active {
+      background: rgba(201, 162, 75, 0.18);
+      border-color: var(--gold);
+      color: #ffffff;
+      box-shadow: 0 0 0 1px rgba(201, 162, 75, 0.5);
+    }
+    .desk-num {
+      display: block;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      font-weight: 800;
+      margin-bottom: 0.15rem;
+    }
+    .desk-name { font-size: 0.88rem; font-weight: 700; display: block; }
+    .desk-panel {
+      background: rgba(255, 255, 255, 0.97);
+      color: var(--ink);
+      border-radius: 8px;
+      border-left: 5px solid var(--gold);
+      padding: 1.5rem 1.7rem;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.28);
+    }
+    .desk-panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.65rem;
+      margin-bottom: 0.95rem;
+    }
+    .desk-panel h3 { margin: 0; color: var(--navy); font-size: 1.28rem; }
+    .desk-badge {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--gold-soft);
+      border: 1px solid #e5cb8a;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+    }
+    .desk-cols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.2rem;
+    }
+    .desk-list { margin: 0.4rem 0 0; padding-left: 1.15rem; }
+    .desk-list li { margin-bottom: 0.42rem; font-size: 0.95rem; }
+
+    /* Media & Books */
     .book-flex { display: flex; gap: 1.2rem; align-items: flex-start; }
-    .book-flex img { width: 135px; border-radius: 4px; box-shadow: 0 8px 20px rgba(0,0,0,0.22); }
-    .isbn { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.8rem; color: var(--muted); background: #f1f4f9; padding: 0.35rem 0.55rem; border-radius: 4px; display: inline-block; margin-top: 0.4rem; }
-    .showcase-img { width: 100%; border-radius: 6px; border: 1px solid var(--border); margin: 1.4rem 0 0; }
-    .crystal-hero { width: 100%; max-width: 780px; display: block; margin: 1.8rem auto 0; border-radius: 10px; border: 1px solid rgba(56,189,248,0.32); box-shadow: 0 18px 42px rgba(7,13,25,0.28); }
-    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.92rem; }
-    th, td { padding: 0.7rem 0.85rem; border-bottom: 1px solid var(--border); text-align: left; }
-    th { background: var(--navy); color: #fff; font-family: system-ui, sans-serif; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; }
-    footer { background: var(--navy-deep); color: #9fb3cc; padding: 2rem 1.5rem; font-size: 0.88rem; border-top: 2px solid var(--gold); }
-    footer a { color: var(--gold); }
+    .book-flex img { width: 132px; flex-shrink: 0; border-radius: 4px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22); }
+    .isbn {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: #f1f4f9;
+      padding: 0.35rem 0.55rem;
+      border-radius: 4px;
+      display: inline-block;
+      margin-top: 0.4rem;
+    }
+    .book-actions { margin-top: 0.7rem; display: flex; gap: 0.48rem; flex-wrap: wrap; }
+    .btn-sm { padding: 0.42rem 0.82rem; font-size: 0.81rem; }
+    .showcase-img {
+      width: 100%;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      box-shadow: 0 6px 20px rgba(12, 29, 54, 0.08);
+      margin: 1.4rem 0 0;
+      display: block;
+    }
+    .img-caption {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin: 0.55rem 0 0;
+      text-align: center;
+    }
+    .crystal-hero {
+      width: 100%;
+      max-width: 780px;
+      display: block;
+      margin: 1.8rem auto 0;
+      border-radius: 10px;
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      box-shadow: 0 18px 42px rgba(7, 13, 25, 0.28);
+    }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; border-radius: 7px; border: 1px solid var(--border); box-shadow: 0 4px 14px rgba(12, 29, 54, 0.04); }
+    table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.91rem; }
+    th, td { padding: 0.72rem 0.9rem; border-bottom: 1px solid var(--border); text-align: left; }
+    th {
+      background: var(--navy);
+      color: #fff;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #f8fafc; }
+
+    /* Footer */
+    footer {
+      background: var(--navy-deep);
+      color: #9fb3cc;
+      padding: 2.2rem 1.5rem;
+      font-size: 0.87rem;
+      border-top: 2px solid var(--gold);
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    @media (max-width: 900px) {
+      .desk-tabs { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 680px) {
+      .book-flex { flex-direction: column; }
+      .book-flex img { width: 145px; }
+      .nav-links { gap: 0.75rem; }
+    }
+    @media (max-width: 500px) {
+      .desk-tabs { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
-  <header class="hero">
+
+  <nav class="topnav" aria-label="Primary Navigation">
+    <div class="topnav-inner">
+      <a class="nav-brand" href="#top">
+        <img src="assets/axiomprism_favicon_64.png" alt="axiomPRISM™ emblem" />
+        <span>Agency MBS &amp; axiomPRISM&#8482;</span>
+        <span class="ver-pill">v2.0.0</span>
+      </a>
+      <div class="nav-links">
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#platform">v2.0.0 Validation</a>
+        <a href="#desks">8-Desk Suite</a>
+        <a href="#volumes">Volumes I &amp; II</a>
+        <a href="#labs">Companion Labs</a>
+        <a href="#advisory">Advisory</a>
+        <a class="nav-cta" href="https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml">Request Demo</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
     <div class="container">
-      <img class="brand-lockup" src="assets/axiomprism_3d_lockup_dark.png" alt="axiomPRISM™" />
+      <div class="hero-top-row">
+        <img class="brand-lockup" src="assets/axiomprism_3d_lockup_dark.png" alt="axiomPRISM™" />
+        <span class="release-badge">axiomPRISM&#8482; 2.0.0 &middot; MSR v2.3 &middot; December 2026 Release</span>
+      </div>
       <div class="eyebrow">Monographs in Quantitative Fixed Income &amp; Institutional Mortgage Analytics</div>
-      <h1>Agency MBS (Volumes I &amp; II) &amp; The <span class="axiom-inline">axiom</span><span class="prism-inline">PRISM&#8482;</span> Platform</h1>
+      <h1>Agency MBS (Volumes I &amp; II) &amp; The <span class="axiom-inline">axiom</span><span class="prism-inline">PRISM&#8482; 2.0.0</span> Platform</h1>
       <div class="subtitle">
-        A unified three-tier ecosystem by <strong>Donald A Kayum, MA(Oxon) ACA</strong>: 584 pages of post-LIBOR Agency MBS, REMIC &amp; MSR theory and desk execution, controlled-access Python/Jupyter companion labs for verified readers and instructors, and the commercial <strong><em>axiom</em>PRISM&#8482;</strong> valuation, structuring, and model-governance platform.
+        A unified three-tier ecosystem by <strong>Donald A Kayum, MA(Oxon) ACA</strong>: 584 pages of post-LIBOR Agency MBS, REMIC &amp; MSR theory and desk execution, controlled-access Python/Jupyter companion labs for verified readers and instructors, and the eight-desk commercial <strong><em>axiom</em>PRISM&#8482; 2.0.0</strong> valuation, structuring, MSR hedging, and SR 11-7 / SR 26-2 model-governance platform.
       </div>
       <div class="cta-row">
-        <a class="btn btn-gold" href="https://github.com/dkayum62/agency-mbs/blob/main/BOOK_CONTENTS.md">Explore All 46 Chapters &amp; ISBNs</a>
-        <a class="btn btn-crimson" href="https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml">Request axiomPRISM Demo / Desk Pack</a>
+        <a class="btn btn-gold" href="https://www.amazon.co.uk/dp/1065636415" target="_blank" rel="noopener">Order Volume I on Amazon UK</a>
+        <a class="btn btn-crimson" href="https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml">Request axiomPRISM&#8482; 2.0.0 Demo</a>
+        <a class="btn btn-outline" href="https://github.com/dkayum62/agency-mbs/blob/main/BOOK_CONTENTS.md">Explore All 46 Chapters</a>
         <a class="btn btn-outline" href="https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml">Request Companion Lab Access</a>
       </div>
-      <img class="hero-banner" src="assets/hero_books_and_prism_banner.png" alt="Agency MBS Volumes I &amp; II and axiomPRISM Platform Showcase" />
+
+      <div class="kpi-strip" aria-label="Platform and Reference Highlights">
+        <div class="kpi-box">
+          <div class="kpi-label">Reference Treatise</div>
+          <div class="kpi-val">46 Ch. &middot; 584 pp.</div>
+          <div class="kpi-sub">Vol. I (376 pp.) + Vol. II (208 pp.)</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Production Architecture</div>
+          <div class="kpi-val">8 Live Desks</div>
+          <div class="kpi-sub">TBA, REMIC, MSR v2.3, ALM &amp; MRM</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Blind 18M OOT Validation</div>
+          <div class="kpi-val">9 / 9 Sleeves</div>
+          <div class="kpi-sub">59.8% 4-Ch R&sup2; &middot; &minus;38.5% CRPS</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Hybrid IRD &amp; SABR Skew</div>
+          <div class="kpi-val">0.35 bp RMSE</div>
+          <div class="kpi-sub">91/91 Butterfly-Free Normal SABR</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Agency REMIC Coverage</div>
+          <div class="kpi-val">348k+ Tranches</div>
+          <div class="kpi-sub">1,385+ Deals &middot; &lt;1e&minus;10 Conservation</div>
+        </div>
+      </div>
+
+      <img class="hero-banner" src="assets/hero_books_and_prism_banner.png" alt="Agency MBS Volumes I &amp; II and axiomPRISM Institutional Platform Showcase" />
     </div>
   </header>
 
   <section id="ecosystem">
     <div class="container">
       <h2>Three-Tier Quantitative Ecosystem</h2>
+      <p class="section-lead">
+        Built with a strict separation between open pedagogical intuition, complete print mathematical exposition, and enterprise-scale commercial production—ensuring every model equation reconciles seamlessly from classroom notebook to live trading and regulatory validation.
+      </p>
       <div class="grid-3">
         <div class="card labs">
-          <h3>Tier 1 · Controlled-Access Python Labs</h3>
-          <p>8 self-contained <code>NumPy</code> / <code>SciPy</code> Jupyter notebooks available to verified readers and adopting university instructors—covering <code>3F-BGM</code>, monotone projections vs. step-trees, <code>REMIC</code> conservation, and <code>MAR32 PLA</code>.</p>
+          <h3>Tier 1 &middot; Controlled-Access Python Labs</h3>
+          <p>8 self-contained <code>NumPy</code> / <code>SciPy</code> Jupyter notebooks available to verified readers and adopting university instructors—covering <code>3F-BGM</code>, monotone projections vs. step-trees, <code>REMIC</code> conservation, <code>MSR</code> cash flows, and <code>MAR32 PLA</code>.</p>
           <p><a href="https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml"><strong>Request Verified Access &rarr;</strong></a></p>
         </div>
         <div class="card">
-          <h3>Tier 2 · Two-Volume Reference Set (584 pp.)</h3>
+          <h3>Tier 2 &middot; Two-Volume Reference Set (584 pp.)</h3>
           <p>46 chapters and 7 appendices spanning <code>UMBS</code>/<code>GNMA</code> plumbing, <code>SOFR</code> <code>BGM</code>, monotone lattices, wrappers, <code>ARMs</code>, <code>EBOs</code>, prospectus <code>REMIC</code>s, 9-bucket Explain, <code>ASC 310-20</code>/<code>860-50</code>, <code>FFIEC</code>, and Euler <code>RAROC</code>.</p>
           <p><a href="https://github.com/dkayum62/agency-mbs/blob/main/BOOK_CONTENTS.md"><strong>Browse All 46 Chapters &rarr;</strong></a></p>
         </div>
         <div class="card prism">
-          <h3>Tier 3 · <em>axiom</em>PRISM&#8482; Enterprise Platform &amp; Advisory</h3>
-          <p>Commercial CUSIP-level Agency pass-through, wrapper, <code>ARM</code>, three-agency prospectus <code>REMIC</code> (<code>FNR</code>/<code>FHR</code>/<code>GNR</code>), daily P&amp;L Explain, and loan-tape Single-Family <code>MSR</code> valuation &amp; <code>SR 26-2</code> / <code>SS1/23</code> validation suite.</p>
-          <p><a href="https://github.com/dkayum62/agency-mbs/blob/main/PRISM_PLATFORM.md"><strong>Explore axiomPRISM&#8482; Capabilities &rarr;</strong></a></p>
+          <h3>Tier 3 &middot; <em>axiom</em>PRISM&#8482; 2.0.0 Platform &amp; Advisory</h3>
+          <p>Eight-desk institutional CUSIP pass-through, wrapper, <code>ARM</code>, three-agency prospectus <code>REMIC</code> (<code>FNR</code>/<code>FHR</code>/<code>GNR</code>), <code>MSR v2.3</code> &amp; Hybrid IRD/SABR hedging, 5-layer pricing uncertainty, and <code>SR 11-7</code> / <code>SR 26-2</code> / <code>SS1/23</code> validation suite.</p>
+          <p><a href="https://github.com/dkayum62/agency-mbs/blob/main/PRISM_PLATFORM.md"><strong>Explore axiomPRISM&#8482; 2.0.0 Datasheet &rarr;</strong></a></p>
         </div>
       </div>
       <img class="crystal-hero" src="assets/axiomprism_3d_hero.png" alt="axiomPRISM 3D Hexagonal Lattice-Crystal Platform Architecture" />
     </div>
   </section>
 
-  <section id="volumes" style="background:#eef2f7;">
+  <section id="platform" class="alt">
     <div class="container">
-      <h2>The Two-Volume Reference Series</h2>
+      <h2><em>axiom</em>PRISM&#8482; 2.0.0 &middot; December 2026 Quantitative &amp; MSR v2.3 Architecture</h2>
+      <p class="section-lead">
+        Engineered as a zero-dependency pure <code>NumPy</code>/<code>Numba</code> float64 valuation engine paired with QuantLib SOFR curve plumbing, <strong>axiomPRISM&#8482; 2.0.0</strong> eliminates tree-induced convexity kinks, delivers sub-5ms pathwise reverse-mode sensitivities, and bridges physical borrower behavior directly to live risk-neutral desk execution.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>1. Clean-Room 4-Channel Prepayment Physics</h3>
+          <p>Separates Voluntary Refinancing, Housing Turnover, Partial Curtailment, and Involuntary Delinquency / Ginnie Mae <code>EBO</code> buyouts with multi-moment loan-level quadrature, deterministic U.S. business closing-day normalization, and causal 6-week rate-lock lag physics—achieving <code>0</code> monotonicity violations across <code>&minus;400..+400 bps</code> and winning <code>9 / 9</code> blind 18-month out-of-sample sleeves.</p>
+          <div class="tag-row">
+            <span class="tag">59.8% 4-Ch OOT R&sup2;</span>
+            <span class="tag">2.18% &ge;6M Survival MAE</span>
+            <span class="tag">7/7 Hard ARM Constraints</span>
+          </div>
+        </div>
+
+        <div class="card violet">
+          <h3>2. Smooth <em>C</em>&sup2; Calibration &amp; 5-Layer Pricing Uncertainty</h3>
+          <p>Replaces noisy cross-sectional decision trees with smooth orthogonal risk-neutral S-curves and <em>C</em>&sup2; Gaussian-process parameter allocation (<code>0.9883</code> unseen holdout price <code>R&sup2;</code>, <code>0.498y</code> OAD MAE across <code>N = 1,224</code> pools). Every CUSIP price carries coupled CIR prepayment volatility, a positive-weight 7-point Unscented Transform, strictly non-negative skew-aware Entropic <code>MRVA</code> (<code>ASC 820</code> / <code>CRR AVA</code>), and 4-bucket OAS attribution.</p>
+          <div class="tag-row">
+            <span class="tag">0.9883 Holdout R&sup2;</span>
+            <span class="tag">7-Pt Positive UT</span>
+            <span class="tag">Entropic MRVA &ge; 0</span>
+          </div>
+        </div>
+
+        <div class="card prism">
+          <h3>3. Institutional MSR v2.3 &amp; Hybrid IRD / SABR Engine</h3>
+          <p>Canonical <code>GSE</code> vs. <code>GNMA</code> and Non-Judicial vs. Judicial servicing physics with exact <code>$0.000M</code> 240-month single-engine parity between Mark-to-Market valuation and Bulk / Excess-Strip / Co-Issue Acquisition Pro Forma. Anchored to daily SOFR discount factors, a <code>91/91</code> butterfly-free Pure Normal <code>SABR (&beta; = 0)</code> 1D PDE skew engine (<code>0.35 bp</code> RMSE), Global Regularized RFR Caplet Strip (<code>1.03 bp</code> ATM RMSE), 6-structure Option/Collar frontier, and a Two-Sided Enterprise Survival Matrix tracking <code>T+1</code> Cash VM traps, <code>Basel III</code> <code>25%</code> CET1 cliffs, and <code>GNMA APM 22-09</code> <code>6%</code> RBCR.</p>
+          <div class="tag-row">
+            <span class="tag">0.35 bp SABR PDE</span>
+            <span class="tag">T+1 Cash VM Trap</span>
+            <span class="tag">Basel III &amp; GNMA RBCR</span>
+          </div>
+        </div>
+
+        <div class="card gold">
+          <h3>4. Closed-Loop MRM Surveillance &amp; FRTB MAR32</h3>
+          <p>Three-pillar institutional backtesting (<code>BKT-1</code> physical speed, <code>BKT-2</code> zero-lookahead roll-forward valuation, <code>BKT-3</code> empirical duration &amp; dynamic hedge P&amp;L) paired with 6-sleeve Bayesian Online Changepoint Detection (<code>BOCPD</code>), 3-month localized drift gating, proper probabilistic scoring (<code>&minus;38.5%</code> CRPS reduction, <code>89.4%</code> nominal 90% coverage), <code>9</code>-pillar par <code>SOFR</code> KRDs, and <code>FRTB MAR32</code> Hybrid Historical VaR/ES.</p>
+          <div class="tag-row">
+            <span class="tag">6-Sleeve NIG BOCPD</span>
+            <span class="tag">&minus;38.5% CRPS Error</span>
+            <span class="tag">FRTB MAR32 Ready</span>
+          </div>
+        </div>
+      </div>
+
+      <img class="showcase-img" src="assets/showcase_v200_platform_benchmarks.png" alt="axiomPRISM 2.0.0 December 2026 Out-of-Sample Prepayment Validation and MSR v2.3 Non-Linear T+1 Cash VM Frontier" />
+      <p class="img-caption">
+        <strong>Figure 1:</strong> Blind 18-month out-of-sample prepayment &amp; probabilistic scoring lift (left) and <code>MSR v2.3</code> non-linear cleared <code>T+1</code> Cash Variation Margin liquidity trap eliminated by long receiver swaptions calibrated via Pure Normal <code>SABR (&beta; = 0)</code> PDE (right).
+      </p>
+    </div>
+  </section>
+
+  <section id="desks" class="dark-band">
+    <div class="container">
+      <h2>Eight-Desk Institutional Architecture Explorer</h2>
+      <p class="section-lead">
+        All eight production workstations share a unified single-source valuation engine, synchronized market-data service, and deterministic audit trail—eliminating spreadsheet silos between trading, structuring, servicing, treasury ALM, and model risk management.
+      </p>
+
+      <div class="desk-tabs" role="tablist" aria-label="axiomPRISM 2.0.0 Institutional Desks">
+        <button class="desk-tab active" role="tab" aria-selected="true" data-desk="0">
+          <span class="desk-num">Desk 01</span>
+          <span class="desk-name">TBA &amp; Specified Pools</span>
+        </button>
+        <button class="desk-tab" role="tab" aria-selected="false" data-desk="1">
+          <span class="desk-num">Desk 02</span>
+          <span class="desk-name">CMO / REMIC Trading</span>
+        </button>
+        <button class="desk-tab" role="tab" aria-selected="false" data-desk="2">
+          <span class="desk-num">Desk 03</span>
+          <span class="desk-name">CMO Structuring &amp; RCR</span>
+        </button>
+        <button class="desk-tab" role="tab" aria-selected="false" data-desk="3">
+          <span class="desk-num">Desk 04 &middot; MSR v2.3</span>
+          <span class="desk-name">MSR Trading &amp; Hedging</span>
+        </button>
+        <button class="desk-tab" role="tab" aria-selected="false" data-desk="4">
+          <span class="desk-num">Desk 05</span>
+          <span class="desk-name">Portfolio ALM &amp; CUSIP</span>
+        </button>
+        <button class="desk-tab" role="tab" aria-selected="false" data-desk="5">
+          <span class="desk-num">Desk 06</span>
+          <span class="desk-name">Quantitative Research Lab</span>
+        </button>
+        <button class="desk-tab" role="tab" aria-selected="false" data-desk="6">
+          <span class="desk-num">Desk 07</span>
+          <span class="desk-name">MRM Governance &amp; Audit</span>
+        </button>
+        <button class="desk-tab" role="tab" aria-selected="false" data-desk="7">
+          <span class="desk-num">Desk 08</span>
+          <span class="desk-name">Model Eval &amp; Shadow</span>
+        </button>
+      </div>
+
+      <div class="desk-panel" id="desk-panel" role="tabpanel" aria-live="polite">
+        <!-- Populated dynamically with zero-JS fallback matching Desk 01 -->
+        <div class="desk-panel-header">
+          <h3 id="dp-title">Desk 01 &middot; TBA Dollar-Roll, CTD Sieves &amp; Specified-Pool Trading</h3>
+          <span class="desk-badge" id="dp-badge">FNCL / FNCI / G2SF &middot; BWIC Batch</span>
+        </div>
+        <div class="desk-cols">
+          <div>
+            <strong>Core Capabilities</strong>
+            <ul class="desk-list" id="dp-cap">
+              <li>Live 12-contract <code>3F-BGM</code> TBA stacks (<code>FNCL</code> &amp; <code>G2SF</code>) with implied financing, specialness vs. SOFR GC repo, and breakeven CPR.</li>
+              <li>Five-sieve specified-pool waterfall (<code>LLB</code>, High-<code>LTV</code>, Geographic, Investor, Low-<code>FICO</code>) enforcing strict Worst-to-Deliver independence rules.</li>
+              <li>Double-story pay-up sub-additivity and batch <code>BWIC</code> relative-value screening with duration-matched TBA hedge ratios.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Institutional Risk Controls</strong>
+            <ul class="desk-list" id="dp-ctrl">
+              <li>Pathwise Cheapest-to-Deliver quality-switching option plus SIFMA <code>&plusmn;0.01%</code> delivery variance valuation.</li>
+              <li>Exact raw decimal vs. street <code>/100</code> Option-Adjusted Convexity (<code>OAC</code>) and <code>9</code>-pillar par <code>SOFR</code> KRD ladders.</li>
+              <li>Live TBA hedge quotes synchronized directly into Desk 4 MSR dynamic hedging books.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="volumes">
+    <div class="container">
+      <h2>The Two-Volume Reference Series (584 Print Pages)</h2>
+      <p class="section-lead">
+        Complete post-LIBOR institutional coverage across 46 chapters, 7 appendices, and 55 pure-vector figures—written as a unified quantitative treatise (Volume I) and desk-execution handbook (Volume II).
+      </p>
       <div class="grid-2">
         <div class="card">
           <div class="book-flex">
-            <img src="assets/cover_volume_1.png" alt="Volume I Cover" />
+            <img src="assets/cover_volume_1.png" alt="Volume I Cover: Agency MBS Markets, Modeling, Valuation, and Risk" />
             <div>
-              <h3>Volume I · Markets, Modeling, Valuation, and Risk</h3>
-              <p><em>From Borrower Behavior to Portfolio Risk</em><br/>27 Chapters · 5 Appendices · 376 Print Pages · 30 Vector Figures</p>
-              <div class="isbn">HC: 978-1-0656364-0-3 · PB: 978-1-0656364-1-0 · PDF: 978-1-0656364-2-7</div>
-              <div style="margin-top:0.65rem; display:flex; gap:0.5rem; flex-wrap:wrap;">
-                <a class="btn btn-gold" style="padding:0.42rem 0.85rem; font-size:0.82rem;" href="https://www.amazon.co.uk/dp/1065636415" target="_blank" rel="noopener">Amazon UK · Paperback</a>
-                <a class="btn btn-outline" style="padding:0.42rem 0.85rem; font-size:0.82rem; color:var(--navy); border-color:var(--navy);" href="https://www.amazon.co.uk/dp/1065636407" target="_blank" rel="noopener">Hardcover</a>
-                <a class="btn btn-outline" style="padding:0.42rem 0.85rem; font-size:0.82rem; color:var(--navy); border-color:var(--navy);" href="https://www.amazon.co.uk/dp/B0H6LZPSTT" target="_blank" rel="noopener">Kindle</a>
+              <h3>Volume I &middot; Markets, Modeling, Valuation, and Risk</h3>
+              <p><em>From Borrower Behavior to Portfolio Risk</em><br/>27 Chapters &middot; 5 Appendices &middot; 376 Print Pages &middot; 30 Vector Figures</p>
+              <div class="isbn">HC: 978-1-0656364-0-3 &middot; PB: 978-1-0656364-1-0 &middot; PDF: 978-1-0656364-2-7</div>
+              <div class="book-actions">
+                <a class="btn btn-gold btn-sm" href="https://www.amazon.co.uk/dp/1065636415" target="_blank" rel="noopener">Amazon UK &middot; Paperback</a>
+                <a class="btn btn-navy-outline btn-sm" href="https://www.amazon.co.uk/dp/1065636407" target="_blank" rel="noopener">Hardcover</a>
+                <a class="btn btn-navy-outline btn-sm" href="https://www.amazon.co.uk/dp/B0H6LZPSTT" target="_blank" rel="noopener">Kindle</a>
               </div>
             </div>
           </div>
         </div>
         <div class="card">
           <div class="book-flex">
-            <img src="assets/cover_volume_2.png" alt="Volume II Cover" />
+            <img src="assets/cover_volume_2.png" alt="Volume II Cover: Agency MBS Convexity on the Desk" />
             <div>
-              <h3>Volume II · Convexity on the Desk</h3>
-              <p><em>Pricing, Risk, and P&amp;L Attribution Across Pass-Throughs, CMOs, IO/POs, and MSRs</em><br/>19 Chapters · 2 Appendices · 208 Print Pages · 25 Vector Figures</p>
-              <div class="isbn">HC: 978-1-0656364-3-4 · PB: 978-1-0656364-4-1 · PDF: 978-1-0656364-5-8</div>
+              <h3>Volume II &middot; Convexity on the Desk</h3>
+              <p><em>Pricing, Risk, and P&amp;L Attribution Across Pass-Throughs, CMOs, IO/POs, and MSRs</em><br/>19 Chapters &middot; 2 Appendices &middot; 208 Print Pages &middot; 25 Vector Figures</p>
+              <div class="isbn">HC: 978-1-0656364-3-4 &middot; PB: 978-1-0656364-4-1 &middot; PDF: 978-1-0656364-5-8</div>
+              <div class="book-actions">
+                <a class="btn btn-navy-outline btn-sm" href="https://github.com/dkayum62/agency-mbs/blob/main/BOOK_CONTENTS.md#volume-ii--agency-mbs-convexity-on-the-desk">Browse All 19 Chapters</a>
+                <a class="btn btn-crimson btn-sm" href="https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml">Team / Desk Packs</a>
+              </div>
             </div>
           </div>
         </div>
       </div>
-      <img class="showcase-img" src="assets/showcase_monotone_vs_trees_and_remic.png" alt="Monotone Projection vs Step-Trees and REMIC Conservation Benchmark" />
+
+      <img class="showcase-img" src="assets/showcase_monotone_vs_trees_and_remic.png" alt="Monotone Projection vs Step-Trees on MBS OAC and Agency REMIC PAC Collar Conservation" />
+      <p class="img-caption">
+        <strong>Figure 2:</strong> Companion Labs benchmark illustrating how unconstrained decision trees corrupt finite-difference Option-Adjusted Convexity (left) and exact collateral cash-flow conservation across Agency <code>REMIC</code> PAC/Support classes (right).
+      </p>
+    </div>
+  </section>
+
+  <section id="labs" class="alt">
+    <div class="container">
+      <h2>8 Controlled-Access Companion Python Labs &amp; 12-Week Syllabus</h2>
+      <p class="section-lead">
+        Verified readers of Volumes I &amp; II, university <code>MFE</code> / quantitative-finance instructors, and institutional desk evaluation teams may request read-only collaborator access to the private <code>agency-mbs-companion-labs</code> repository.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Lab</th>
+              <th>Core Quantitative &amp; Desk Mechanics</th>
+              <th>Vol. I</th>
+              <th>Vol. II</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Lab 01</strong></td><td><code>32nds</code> (<code>100-17+</code>), <code>SMM</code>/<code>CPR</code>/<code>PSA</code>, <code>45d</code>/<code>50d</code>/<code>55d</code> remittance float &amp; negative convexity</td><td>Ch. 1&ndash;4</td><td>Ch. 1</td></tr>
+            <tr><td><strong>Lab 02</strong></td><td><code>SOFR</code> bootstrapping, <code>ZCB</code> martingale alignment (<code>&lt;1e&minus;13</code>), <code>1F-HW</code> vs. <code>3F-BGM</code> <code>2s10s</code> twists</td><td>Ch. 5&ndash;7</td><td>Ch. 3</td></tr>
+            <tr><td><strong>Lab 03</strong></td><td><strong>Benchmark:</strong> Unconstrained step-trees vs. 1D/2D monotone projections on <code>OAD</code> &amp; <code>OAC</code></td><td>Ch. 9&ndash;11, 24</td><td>Ch. 3, 16</td></tr>
+            <tr><td><strong>Lab 04</strong></td><td><code>OAS</code> vs. <code>ZV-Spread</code>, Option Cost across <code>2.5%&ndash;6.5%</code> stack &amp; par-bootstrapped <code>SOFR</code> KRDs</td><td>Ch. 18&ndash;19</td><td>Ch. 3, 14</td></tr>
+            <tr><td><strong>Lab 05</strong></td><td><code>TBA</code> dollar-roll implied financing, <code>W2D</code>/<code>CTD</code> adverse selection &amp; <code>LLB</code>/<code>NY</code> pay-ups</td><td>Ch. 20</td><td>Ch. 2, 4&ndash;5</td></tr>
+            <tr><td><strong>Lab 06</strong></td><td>Exact <code>PV(IO) + PV(PO) = PV(Pool)</code> recombination, <code>IO</code> negative duration &amp; <code>CPR01</code></td><td>Ch. 23</td><td>Ch. 6&ndash;7</td></tr>
+            <tr><td><strong>Lab 07</strong></td><td><code>$100M</code> 5-class <code>PAC</code>/<code>Support</code>/<code>Z</code>/<code>Floater</code>/<code>IIO</code> REMIC, collar busting &amp; <code>RCR</code> parity</td><td>Ch. 21&ndash;23</td><td>Ch. 8&ndash;12</td></tr>
+            <tr><td><strong>Lab 08</strong></td><td><code>$1.00B</code> 9-bucket Desk P&amp;L Explain, <code>FRTB MAR32 PLA</code> gates &amp; <code>UMBS</code> vs. <code>GNMA</code> <code>MSR</code>s</td><td>Ch. 24&ndash;27</td><td>Ch. 16&ndash;19</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cta-row" style="margin-top:1.35rem;">
+        <a class="btn btn-gold" href="https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml">Request Companion Lab Access</a>
+        <a class="btn btn-navy-outline" href="https://github.com/dkayum62/agency-mbs/blob/main/SYLLABUS.md">View 12-Week Graduate / Desk Syllabus</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="advisory">
+    <div class="container">
+      <h2>Institutional Demos, Validation &amp; Advisory Tracks</h2>
+      <p class="section-lead">
+        Led by <strong>Donald A Kayum, MA(Oxon) ACA</strong> (30+ years across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent <code>FHFA AB 2017-03</code> / structured-mortgage valuation and litigation advisory).
+      </p>
+      <div class="grid-3">
+        <div class="card prism">
+          <h3>Enterprise Platform Licensing</h3>
+          <p>Live walkthroughs and deployment of <strong>axiomPRISM&#8482; 2.0.0</strong> (including <code>MSR v2.3</code> and the Hybrid IRD/SABR engine) for trading desks, mortgage REITs, bank ALM/Treasury groups, and MSR servicers.</p>
+        </div>
+        <div class="card">
+          <h3>Independent Model Validation</h3>
+          <p>Challenger benchmarking and governance packs aligned with <code>FRB SR 11-7</code> / <code>SR 26-2</code>, <code>UK PRA SS1/23</code>, <code>OCC 2026-13</code>, <code>FHFA AB 2017-03</code>, and <code>FRTB MAR32 PLA</code> attribution gates.</p>
+        </div>
+        <div class="card gold">
+          <h3>MSR, Accounting &amp; Litigation Advisory</h3>
+          <p>Independent portfolio, REMIC, and servicing valuation reviews (<code>ASC 860-50</code>, <code>ASC 310-20</code>, <code>ASC 820</code> / <code>AVA</code>, <code>FFIEC &plusmn;300 bps</code>, <code>Basel III</code> / <code>GNMA RBCR</code>) and expert witness support.</p>
+        </div>
+      </div>
+      <div class="cta-row" style="margin-top:1.4rem;">
+        <a class="btn btn-crimson" href="https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml">Schedule Institutional Briefing</a>
+        <a class="btn btn-navy-outline" href="https://github.com/dkayum62/agency-mbs/blob/main/PRISM_PLATFORM.md">Read Full axiomPRISM&#8482; 2.0.0 Datasheet</a>
+      </div>
     </div>
   </section>
 
   <footer>
-    <div class="container">
-      <strong>&copy; 2026 Donald A Kayum, MA(Oxon) ACA</strong> · London, United Kingdom · axiomPRISM&#8482; ·
-      <a href="https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml">axiomPRISM&#8482; Platform Demos, Advisory &amp; Multi-Seat Desk Packs</a> ·
-      <a href="https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml">Request Companion Lab Access</a>
+    <div class="container footer-grid">
+      <div>
+        <strong>&copy; 2026 Donald A Kayum, MA(Oxon) ACA</strong> &middot; London, United Kingdom &middot; <em>axiom</em>PRISM&#8482; 2.0.0
+      </div>
+      <div>
+        <a href="https://github.com/dkayum62/agency-mbs">GitHub Portal</a> &middot;
+        <a href="https://github.com/dkayum62/agency-mbs/blob/main/PRISM_PLATFORM.md">Platform Datasheet</a> &middot;
+        <a href="https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml">Demos &amp; Desk Packs</a> &middot;
+        <a href="https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml">Lab Access</a>
+      </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var desks = [
+        {
+          title: "Desk 01 \u00b7 TBA Dollar-Roll, CTD Sieves & Specified-Pool Trading",
+          badge: "FNCL / FNCI / G2SF \u00b7 BWIC Batch",
+          cap: [
+            "Live 12-contract <code>3F-BGM</code> TBA stacks (<code>FNCL</code> &amp; <code>G2SF</code>) with implied financing, specialness vs. SOFR GC repo, and breakeven CPR.",
+            "Five-sieve specified-pool waterfall (<code>LLB</code>, High-<code>LTV</code>, Geographic, Investor, Low-<code>FICO</code>) enforcing strict Worst-to-Deliver independence rules.",
+            "Double-story pay-up sub-additivity and batch <code>BWIC</code> relative-value screening with duration-matched TBA hedge ratios."
+          ],
+          ctrl: [
+            "Pathwise Cheapest-to-Deliver quality-switching option plus SIFMA <code>&plusmn;0.01%</code> delivery variance valuation.",
+            "Exact raw decimal vs. street <code>/100</code> Option-Adjusted Convexity (<code>OAC</code>) and <code>9</code>-pillar par <code>SOFR</code> KRD ladders.",
+            "Live TBA hedge quotes synchronized directly into Desk 4 MSR dynamic hedging books."
+          ]
+        },
+        {
+          title: "Desk 02 \u00b7 Three-Agency CMO / REMIC Trading & Waterfall Analytics",
+          badge: "1,385+ Deals \u00b7 348,000+ Tranches",
+          cap: [
+            "Compiled prospectus waterfall bytecode execution across real <code>FNR</code>, <code>FHR</code>, and <code>GNR</code> Agency REMIC trusts.",
+            "Full support for <code>SEQ</code>, <code>PAC</code>/<code>TAC</code> schedules, Companion/Support, <code>NAS</code> lockouts, <code>VADM</code>/<code>Z</code>-accruals, Capped <code>SOFR</code> Floaters, and Inverse <code>IIO</code>s.",
+            "Tranche-level <code>OAS</code>, Option Cost, <code>WAL</code>, <code>9-KRD</code>, <code>CPR01</code>, and collar-erosion diagnostics across rate-shift ladders."
+          ],
+          ctrl: [
+            "Machine-precision monthly cash-flow conservation (<code>&lt; 1e&minus;10</code>) verifying 100% collateral principal &amp; interest reconciliation.",
+            "Zero-recursion compiled execution sharing one exact waterfall engine across Desk 2 Trading, Desk 3 Structuring, and Desk 8 Evaluation.",
+            "Automated issuance-to-seasoned prospectus decrement table verification prior to risk admission."
+          ]
+        },
+        {
+          title: "Desk 03 \u00b7 New-Issue CMO Structuring & RCR / MACR Arbitrage",
+          badge: "TBA-to-REMIC \u00b7 RCR Conservation",
+          cap: [
+            "Interactive structuring sandbox carving TBA or specified collateral into senior <code>PAC</code>, Support, <code>Z</code>, Floater, Inverse, and Strip classes.",
+            "Combinatorial <code>RCR</code> / <code>MACR</code> / <code>MX</code> exchange recombination schedules and structuring arbitrage P&amp;L screens.",
+            "Instant collar sensitivity stress tests quantifying Support tranche WAL drift under extreme rally and sell-off paths."
+          ],
+          ctrl: [
+            "Exact arbitrage-free market-value conservation (<code>PV(Tranches) = PV(Collateral)</code>) across every stochastic rate path.",
+            "Automated <code>FFIEC &plusmn;300 bps</code> High-Risk Mortgage Security stress testing and <code>ASC 310-20</code> effective-yield cliff screening.",
+            "Deterministic prospectus JSON audit trail linking deal geometry directly to downstream trading desks."
+          ]
+        },
+        {
+          title: "Desk 04 \u00b7 Institutional MSR Valuation, Hybrid IRD & Liquidity (MSR v2.3)",
+          badge: "GSE / GNMA Split \u00b7 SABR PDE",
+          cap: [
+            "Canonical <code>GSE</code> vs. <code>GNMA</code> and Non-Judicial vs. Judicial servicing assumptions with live override propagation across all tabs.",
+            "Exact <code>$0.000M</code> 240-month single-engine cash-flow parity between Mark-to-Market valuation and Bulk / Excess-Strip (<code>ESS</code>) / Co-Issue Acquisition Pro Forma.",
+            "Two-layer QuantLib + Numba IRD &amp; TBA engine: <code>91/91</code> butterfly-free Pure Normal <code>SABR (&beta; = 0)</code> PDE (<code>0.35 bp</code> RMSE), Global Regularized RFR Caplet Strip (<code>1.03 bp</code>), and 6-structure Option/Collar frontier."
+          ],
+          ctrl: [
+            "Non-linear <code>T+1</code> Cash Variation Margin liquidity trap modeling: exact <code>$0</code> selloff Cash VM on long options vs. symmetric Swap/TBA calls.",
+            "Two-Sided Enterprise Survival Matrix tracking rally warehouse margin calls + GNMA advancing vs. selloff VM + <code>Basel III</code> <code>25%</code> CET1 cliff + <code>GNMA APM 22-09</code> <code>6%</code> RBCR.",
+            "GAAP (<code>0%</code> recapture) vs. Economic Retention (<code>35%</code>) hedge-mismatch bridge, 6 named macro regimes, and 10-sheet institutional Excel exports."
+          ]
+        },
+        {
+          title: "Desk 05 \u00b7 Portfolio ALM, CUSIP Pricer & 5-Layer Pricing Uncertainty",
+          badge: "P- vs. Q-Measure \u00b7 Entropic MRVA",
+          cap: [
+            "Interactive CUSIP-level pass-through, Mega/Giant/Super wrapper, and post-LIBOR <code>SOFR</code> / <code>CMT</code> Hybrid <code>ARM</code> pricer.",
+            "Side-by-side physical (<code>&#8473;</code>) vs. risk-neutral (<code>&#8474;</code>) prepayment S-curves and deterministic vs. stochastic <code>3F-BGM</code> CPR trajectories.",
+            "Portfolio-level <code>9-KRD</code> aggregation, historical <code>VaR</code>/<code>ES</code>, and 9-bucket Daily Desk P&amp;L Explain."
+          ],
+          ctrl: [
+            "5-Layer Pricing Uncertainty: Coupled CIR prepayment volatility, positive-weight 7-point Unscented Transform, and skew-aware Entropic <code>MRVA &ge; 0</code> (<code>ASC 820</code> / <code>AVA</code>).",
+            "Zero-double-counting 4-bucket OAS decomposition with deep-premium duration guard.",
+            "Colorblind-safe Light / Slate / Dark executive workspaces verified across all analytical charts."
+          ]
+        },
+        {
+          title: "Desk 06 \u00b7 Quantitative Research & Prepayment Physics Lab",
+          badge: "4-Ch Competing Hazards \u00b7 GH-9pt",
+          cap: [
+            "Clean-room 4-channel loan-level competing hazards (Voluntary Refi, Turnover, Curtailment, EBO) with multi-moment Gauss-Hermite quadrature.",
+            "Monotonic glass-box lattice estimation, Empirical Bayes small-pool shrinkage, and Beta-Binomial jump-diffusion tail calibration.",
+            "Deterministic U.S. business closing-day normalization and causal 6-week primary mortgage rate-lock lag diagnostics."
+          ],
+          ctrl: [
+            "Zero monotonicity reversals enforced mathematically across <code>&minus;400..+400 bps</code> refinancing incentives and all <code>7/7</code> ARM risk dimensions.",
+            "Strict point-in-time anti-leakage splits separating in-sample training from blind 18-month out-of-sample holdouts.",
+            "Sub-5ms unified float64 pathwise valuation with exact reverse-mode parameter sensitivities."
+          ]
+        },
+        {
+          title: "Desk 07 \u00b7 Closed-Loop MRM Governance & Process Control",
+          badge: "SR 11-7 / SR 26-2 \u00b7 6-Sleeve BOCPD",
+          cap: [
+            "Three-Pillar Institutional Backtesting: <code>BKT-1</code> physical tracking (<code>1.85M</code> pool-months), <code>BKT-2</code> frozen <code>&#8474;</code> roll-forward, and <code>BKT-3</code> empirical duration &amp; hedge horserace.",
+            "Six-sleeve Adams-MacKay conjugate Normal-Inverse-Gamma <code>BOCPD</code> paired with automated 3-month localized drift gating.",
+            "Unified Beta-Binomial overdispersion testing (<code>P3-C</code>) across small pools, single-issuer FRM, 4-channel loan cohorts, and Giants."
+          ],
+          ctrl: [
+            "Monthly automated publication of five regulatory governance dossiers aligned with <code>FRB SR 11-7</code>, <code>SR 26-2</code>, <code>PRA SS1/23</code>, and <code>OCC 2026-13</code>.",
+            "Cryptographic SHA-256 registry preserving immutable historical champion baselines and audit reproducibility.",
+            "Proper probabilistic scoring (<code>CRPS</code> / <code>PIT</code>) auditing full predictive distributions rather than point means alone."
+          ]
+        },
+        {
+          title: "Desk 08 \u00b7 Model Evaluation, Shadow Benchmarking & FRTB HVaR",
+          badge: "10/10 Shadow Gates \u00b7 MAR32",
+          cap: [
+            "Parallel challenger-vs.-champion shadow testing evaluating speed accuracy, pricing parity, OAS stability, and dynamic hedge P&amp;L.",
+            "Warped <em>C</em>&sup2; multi-dimensional risk cube evaluation and <code>FRTB MAR32</code> Hybrid Historical VaR / Expected Shortfall backtesting.",
+            "Multi-deal parallel REMIC portfolio stress sweeps across rate, volatility, and prepayment regime shocks."
+          ],
+          ctrl: [
+            "Enforces <code>10/10</code> Phase 5 Parallel Shadow exit gates and bit-exact deterministic reproducibility prior to release promotion.",
+            "Verifies zero silent regressions against frozen champion baselines via automated continuous test gates.",
+            "Direct executive sign-off telemetry feeding Desk 7 regulatory governance packets."
+          ]
+        }
+      ];
+
+      var tabs = document.querySelectorAll(".desk-tab");
+      var titleEl = document.getElementById("dp-title");
+      var badgeEl = document.getElementById("dp-badge");
+      var capEl = document.getElementById("dp-cap");
+      var ctrlEl = document.getElementById("dp-ctrl");
+
+      function renderDesk(idx) {
+        var d = desks[idx];
+        if (!d) return;
+        titleEl.textContent = d.title;
+        badgeEl.textContent = d.badge;
+        capEl.innerHTML = d.cap.map(function (item) { return "<li>" + item + "</li>"; }).join("");
+        ctrlEl.innerHTML = d.ctrl.map(function (item) { return "<li>" + item + "</li>"; }).join("");
+        tabs.forEach(function (t, i) {
+          var isAct = i === idx;
+          t.classList.toggle("active", isAct);
+          t.setAttribute("aria-selected", isAct ? "true" : "false");
+        });
+      }
+
+      tabs.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          renderDesk(parseInt(btn.getAttribute("data-desk"), 10));
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
