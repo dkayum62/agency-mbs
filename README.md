@@ -5,7 +5,7 @@
 <br/>
 
 [![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20axiomPRISM%202.0.0-C9A24B?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
-[![Axiom Suite & Research](https://img.shields.io/badge/Axiom%20Suite-Infrastructure%20%26%20Research-1E416E?style=for-the-badge)](https://dkayum62.github.io/)
+[![Platforms & Research](https://img.shields.io/badge/Donald%20A%20Kayum-Platforms%20%26%20Research-1E416E?style=for-the-badge)](https://dkayum62.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
 [![Order Volume I on Amazon UK](https://img.shields.io/badge/Amazon%20UK-Order%20Volume%20I-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.co.uk/dp/1065636415)
 [![46 Chapters](https://img.shields.io/badge/Two--Volume%20Set-46%20Chapters%20%C2%B7%20584%20pp.-0C1D36?style=for-the-badge)](BOOK_CONTENTS.md)
