@@ -7,7 +7,9 @@
 [![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20axiomPRISM%202.0.0-C9A24B?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
 [![Platforms & Research](https://img.shields.io/badge/Donald%20A%20Kayum-Platforms%20%26%20Research-1E416E?style=for-the-badge)](https://dkayum62.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
-[![Order Volume I on Amazon UK](https://img.shields.io/badge/Amazon%20UK-Order%20Volume%20I-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.co.uk/dp/1065636415)
+[![Order Volume I on Amazon](https://img.shields.io/badge/Amazon-Volume%20I%20(US%20%2F%20UK)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/dp/1065636415)
+[![Order Volume II on Amazon](https://img.shields.io/badge/Amazon-Volume%20II%20(US%20%2F%20UK)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/dp/106563644X)
+[![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page-232F3E?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.co.uk/~/e/B0HVT9F2Y4)
 [![46 Chapters](https://img.shields.io/badge/Two--Volume%20Set-46%20Chapters%20%C2%B7%20584%20pp.-0C1D36?style=for-the-badge)](BOOK_CONTENTS.md)
 [![axiomPRISM 2.0.0](https://img.shields.io/badge/Enterprise%20Suite-axiomPRISM%202.0.0%20%C2%B7%20MSR%20v2.3-A63827?style=for-the-badge)](PRISM_PLATFORM.md)
 [![Request Lab Access](https://img.shields.io/badge/Companion%20Labs-Request%20Reader%20%2F%20Faculty%20Access-1B6B5A?style=for-the-badge)](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
@@ -63,9 +65,9 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 ***Agency MBS: Markets, Modeling, Valuation, and Risk***  
 *From Borrower Behavior to Portfolio Risk*
 - **Scope:** `27` Chapters · `5` Appendices · `376` Print pp. (`7.0 × 10.0 in`)
-- **Hardcover ISBN-13:** `978-1-0656364-0-3` ([Amazon UK](https://www.amazon.co.uk/dp/1065636407))
-- **Paperback ISBN-13:** `978-1-0656364-1-0` ([Amazon UK](https://www.amazon.co.uk/dp/1065636415))
-- **Digital / Kindle:** `978-1-0656364-2-7` ([Kindle Edition `B0H6LZPSTT`](https://www.amazon.co.uk/dp/B0H6LZPSTT))
+- **Hardcover ISBN-13:** `978-1-0656364-0-3` ([Amazon US](https://amazon.com/dp/1065636407) · [Amazon UK](https://amazon.co.uk/dp/1065636407))
+- **Paperback ISBN-13:** `978-1-0656364-1-0` ([Amazon US](https://amazon.com/dp/1065636415) · [Amazon UK](https://amazon.co.uk/dp/1065636415))
+- **Kindle Edition:** `B0H6LZPSTT` ([Amazon US](https://amazon.com/dp/B0H6LZPSTT) · [Amazon UK](https://amazon.co.uk/dp/B0H6LZPSTT))
 - **Highlights:** `UMBS`/`GNMA` calendars & float · `SOFR` `OIS` stripping & `3F Displaced BGM` · Equity/`PMI`/`MIP` (`HUD ML 2023-05`) · Monotone prepayment lattices, jump `PIDE`s & Empirical Bayes · `Supers`/`Platinums`, `SOFR ARMs` & `5`-state `EBO`s · $\mathbb{P}\to\mathbb{Q}$ `OAS` calibration · `REMIC` algebra · `SR 26-2`, `MAR32`, `ASC 310-20`, `Basel III 250% RWA` & Euler `RAROC`.
 
 </td>
@@ -75,9 +77,9 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 ***Agency MBS: Convexity on the Desk***  
 *Pricing, Risk, and P&L Attribution Across Pass-Throughs, CMOs, IO/POs, and MSRs*
 - **Scope:** `19` Chapters · `2` Appendices · `208` Print pp. (`7.0 × 10.0 in`)
-- **Hardcover ISBN-13:** `978-1-0656364-3-4`
-- **Paperback ISBN-13:** `978-1-0656364-4-1`
-- **Digital ISBN-13:** `978-1-0656364-5-8`
+- **Hardcover ISBN-13:** `978-1-0656364-3-4` ([Amazon US](https://amazon.com/dp/1065636431) · [Amazon UK](https://amazon.co.uk/dp/1065636431))
+- **Paperback ISBN-13:** `978-1-0656364-4-1` ([Amazon US](https://amazon.com/dp/106563644X) · [Amazon UK](https://amazon.co.uk/dp/106563644X))
+- **Kindle Edition:** `B0H24NJNJM` ([Amazon US](https://amazon.com/dp/B0H24NJNJM) · [Amazon UK](https://amazon.co.uk/dp/B0H24NJNJM))
 - **Highlights:** `TBA` dollar rolls, implied repo specialness & `CTD` shifts · Double-story spec-pool pay-ups & `TBA` basis hedges · `IO`/`PO` empirical vs. model duration · `FNR`/`FHR`/`GNR` prospectus waterfall rule trees, `0.10y` decrement gates & `RCR` arb · `BWIC` hysteresis · `9`-bucket Daily Explain, `ROAC` & `9`-pillar `MSR` hedging under `VM` limits.
 
 </td>

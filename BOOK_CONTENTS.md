@@ -10,7 +10,7 @@
 
 ## Volume I — *Agency MBS: Markets, Modeling, Valuation, and Risk*
 *From Borrower Behavior to Portfolio Risk* (`376` Print pp. · `27` Chapters · `5` Appendices)  
-**ISBN-13:** `978-1-0656364-0-3` ([Hardcover](https://www.amazon.co.uk/dp/1065636407)) · `978-1-0656364-1-0` ([Paperback](https://www.amazon.co.uk/dp/1065636415)) · `978-1-0656364-2-7` ([Kindle `B0H6LZPSTT`](https://www.amazon.co.uk/dp/B0H6LZPSTT))
+**ISBN-13:** `978-1-0656364-0-3` (Hardcover: [US](https://amazon.com/dp/1065636407) / [UK](https://amazon.co.uk/dp/1065636407)) · `978-1-0656364-1-0` (Paperback: [US](https://amazon.com/dp/1065636415) / [UK](https://amazon.co.uk/dp/1065636415)) · Kindle `B0H6LZPSTT` ([US](https://amazon.com/dp/B0H6LZPSTT) / [UK](https://amazon.co.uk/dp/B0H6LZPSTT))
 
 | Part | Chapters & Core Coverage | Scope Note |
 | :--- | :--- | :--- |
@@ -27,7 +27,7 @@
 
 ## Volume II — *Agency MBS: Convexity on the Desk*
 *Pricing, Risk, and P&L Attribution Across Pass-Throughs, CMOs, IO/POs, and MSRs* (`208` Print pp. · `19` Chapters · `2` Appendices)  
-**ISBN-13:** `978-1-0656364-3-4` (Hardcover) · `978-1-0656364-4-1` (Paperback) · `978-1-0656364-5-8` (Digital PDF)
+**ISBN-13:** `978-1-0656364-3-4` (Hardcover: [US](https://amazon.com/dp/1065636431) / [UK](https://amazon.co.uk/dp/1065636431)) · `978-1-0656364-4-1` (Paperback: [US](https://amazon.com/dp/106563644X) / [UK](https://amazon.co.uk/dp/106563644X)) · Kindle `B0H24NJNJM` ([US](https://amazon.com/dp/B0H24NJNJM) / [UK](https://amazon.co.uk/dp/B0H24NJNJM))
 
 | Part | Chapters & Applied Desk Focus |
 | :--- | :--- |

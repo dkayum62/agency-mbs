@@ -6,7 +6,7 @@ authors:
   - family-names: "Kayum"
     given-names: "Donald A"
 version: 2.0.0
-date-released: "2026-12-27"
+date-released: "2026-12-28"
 repository-code: "https://github.com/dkayum62/agency-mbs"
 url: "https://dkayum62.github.io/agency-mbs/"
 keywords:
@@ -29,7 +29,7 @@ references:
         given-names: "Donald A"
     year: 2026
     isbn: "978-1-0656364-0-3"
-    url: "https://www.amazon.co.uk/dp/1065636407"
+    url: "https://amazon.com/dp/1065636407"
     publisher:
       name: "Don Kayum"
       city: "London"
@@ -41,6 +41,7 @@ references:
         given-names: "Donald A"
     year: 2026
     isbn: "978-1-0656364-3-4"
+    url: "https://amazon.com/dp/1065636431"
     publisher:
       name: "Don Kayum"
       city: "London"
