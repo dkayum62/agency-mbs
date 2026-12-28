@@ -119,7 +119,7 @@ def verify_static_portal() -> list[str]:
         if not doc.exists():
             continue
         txt = doc.read_text(encoding="utf-8")
-        for ref in re.findall(r'(?:src|href)=["\'](assets/[^"\']+)["\']', txt):
+        for ref in re.findall(r'(?:src|href)=["\'](assets/[^"\'#?]+)["\']', txt):
             if not (REPO_ROOT / ref).exists():
                 errors.append(f"Broken local asset reference `{ref}` in {doc.relative_to(REPO_ROOT)}")
 
