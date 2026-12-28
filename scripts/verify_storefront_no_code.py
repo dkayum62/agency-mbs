@@ -83,7 +83,7 @@ def verify_static_portal() -> list[str]:
 
     if 'name="google-site-verification"' not in html:
         errors.append("docs/index.html missing google-site-verification meta tag")
-    if 'rel="canonical" href="https://dkayum62.github.io/agency-mbs/"' not in html:
+    if 'rel="canonical" href="https://donaldkayum.com/agency-mbs/"' not in html:
         errors.append("docs/index.html missing canonical URL link tag")
     if 'property="og:image"' not in html:
         errors.append("docs/index.html missing og:image meta tag")
@@ -103,7 +103,7 @@ def verify_static_portal() -> list[str]:
         tree = ET.parse(sitemap_path)
         root = tree.getroot()
         locs = [el.text.strip() for el in root.iter() if el.tag.endswith("loc") and el.text]
-        if "https://dkayum62.github.io/agency-mbs/" not in locs:
+        if "https://donaldkayum.com/agency-mbs/" not in locs:
             errors.append("docs/sitemap.xml missing canonical portal URL")
     except ET.ParseError as exc:
         errors.append(f"Invalid XML in docs/sitemap.xml: {exc}")

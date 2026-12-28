@@ -4,8 +4,8 @@
 
 <br/>
 
-[![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20axiomPRISM%202.0.0-C9A24B?style=for-the-badge)](https://dkayum62.github.io/agency-mbs/)
-[![Platforms & Research](https://img.shields.io/badge/Donald%20A%20Kayum-Platforms%20%26%20Research-1E416E?style=for-the-badge)](https://dkayum62.github.io/)
+[![Showcase Website](https://img.shields.io/badge/Web%20Portal-Books%20%26%20axiomPRISM%202.0.0-C9A24B?style=for-the-badge)](https://donaldkayum.com/agency-mbs/)
+[![Platforms & Research](https://img.shields.io/badge/Donald%20A%20Kayum-Platforms%20%26%20Research-1E416E?style=for-the-badge)](https://donaldkayum.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
 [![Order Volume I on Amazon](https://img.shields.io/badge/Amazon-Volume%20I%20(US%20%2F%20UK)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/dp/1065636415)
 [![Order Volume II on Amazon](https://img.shields.io/badge/Amazon-Volume%20II%20(US%20%2F%20UK)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/dp/106563644X)
