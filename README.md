@@ -9,7 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donald%20Kayum-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donald-kayum-3bb85a83/)
 [![Order Volume I on Amazon](https://img.shields.io/badge/Amazon-Volume%20I%20(US%20%2F%20UK)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/dp/1065636415)
 [![Order Volume II on Amazon](https://img.shields.io/badge/Amazon-Volume%20II%20(US%20%2F%20UK)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/dp/106563644X)
-[![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page-232F3E?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.co.uk/~/e/B0HVT9F2Y4)
+[![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page-232F3E?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/author/donaldkayum)
 [![46 Chapters](https://img.shields.io/badge/Two--Volume%20Set-46%20Chapters%20%C2%B7%20584%20pp.-0C1D36?style=for-the-badge)](BOOK_CONTENTS.md)
 [![axiomPRISM 2.0.0](https://img.shields.io/badge/Enterprise%20Suite-axiomPRISM%202.0.0%20%C2%B7%20MSR%20v2.3-A63827?style=for-the-badge)](PRISM_PLATFORM.md)
 [![Request Lab Access](https://img.shields.io/badge/Companion%20Labs-Request%20Reader%20%2F%20Faculty%20Access-1B6B5A?style=for-the-badge)](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
