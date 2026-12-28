@@ -10,7 +10,7 @@
 [![Order Volume I on Amazon](https://img.shields.io/badge/Amazon-Volume%20I%20(US%20%2F%20UK)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/dp/1065636415)
 [![Order Volume II on Amazon](https://img.shields.io/badge/Amazon-Volume%20II%20(US%20%2F%20UK)-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/dp/106563644X)
 [![Amazon Author Page](https://img.shields.io/badge/Amazon-Author%20Page-232F3E?style=for-the-badge&logo=amazon&logoColor=white)](https://amazon.com/author/donaldkayum)
-[![46 Chapters](https://img.shields.io/badge/Two--Volume%20Set-46%20Chapters%20%C2%B7%20584%20pp.-0C1D36?style=for-the-badge)](BOOK_CONTENTS.md)
+[![57 Chapters](https://img.shields.io/badge/Two--Volume%20Set-57%20Chapters%20%C2%B7%20774%20pp.-0C1D36?style=for-the-badge)](BOOK_CONTENTS.md)
 [![axiomPRISM 2.0.0](https://img.shields.io/badge/Enterprise%20Suite-axiomPRISM%202.0.0%20%C2%B7%20MSR%20v2.3-A63827?style=for-the-badge)](PRISM_PLATFORM.md)
 [![Request Lab Access](https://img.shields.io/badge/Companion%20Labs-Request%20Reader%20%2F%20Faculty%20Access-1B6B5A?style=for-the-badge)](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)
 [![12-Week Syllabus](https://img.shields.io/badge/MFE%20%26%20Desk%20Course-12--Week%20Syllabus-1E416E?style=for-the-badge)](SYLLABUS.md)
@@ -26,7 +26,7 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 | Tier | Offering | Access & Audience |
 | :--- | :--- | :--- |
 | **Tier 1 · Companion Python Labs** | **8 Verified-Access Jupyter Notebooks + [12-Week Syllabus](SYLLABUS.md)** | **Controlled Reader & Faculty Access:** Self-contained `NumPy` / `SciPy` labs illustrating core mathematical laws across Volumes I & II. **[Request Access →](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)** |
-| **Tier 2 · Two-Volume Reference** | ***Agency MBS* — Volumes I & II** *(`46` Chapters · `584` Print pp. · `55` Vector Figures)* | **Print Hardcover / Paperback, Kindle & Team Digital Packs:** Complete post-LIBOR theory, behavioral physics, prospectus `REMIC`s, `GAAP`/`FFIEC`/`MAR32` governance & `MSR` hedging. **[Explore All 46 Chapters →](BOOK_CONTENTS.md)** |
+| **Tier 2 · Two-Volume Reference** | ***Agency MBS* — Volumes I & II** *(`57` Chapters · `774` Print pp. · `87` Figures & Plates)* | **Print Hardcover / Paperback, Kindle & Team Digital Packs:** Complete post-LIBOR theory, behavioral physics, `8`-ch. `MSR`/pipeline manual, prospectus `REMIC`s & Re-REMICs, `GAAP`/`FFIEC`/`MAR32` governance & playbooks. **[Explore All 57 Chapters →](BOOK_CONTENTS.md)** |
 | **Tier 3 · Enterprise Platform** | **[`axiomPRISM™ 2.0.0` Eight-Desk Suite & Advisory](PRISM_PLATFORM.md)** | **Commercial License & Independent Advisory:** Eight live desks covering `CUSIP` pass-throughs/wrappers/`ARMs`, `1,385+` real `FNR`/`FHR`/`GNR` `REMIC` trusts (`348k+` tranches), `MSR v2.3` + `SABR` PDE hedging, 5-layer pricing uncertainty, and `SR 11-7` / `SR 26-2` / `SS1/23` validation. **[Request Briefing →](https://github.com/dkayum62/agency-mbs/issues/new?template=02_prism_and_desk_licensing.yml)** |
 
 ---
@@ -51,11 +51,11 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 </p>
 
 - **Left (`Lab 03` · Vol. I Ch. 9–11 & Ch. 24):** Unconstrained decision trees (`XGBoost` / random forests) fit piecewise-constant leaves with zero slope inside leaves and discontinuous jumps at split thresholds—corrupting finite-difference Option-Adjusted Convexity (`OAC`) and failing Basel `FRTB MAR32` P&L Attribution (`PLA`) gates. Shape-constrained monotone surfaces restore clean institutional Greeks.
-- **Right (`Lab 07` · Vol. I Ch. 21–23 & Vol. II Ch. 8–12):** Agency `REMIC` waterfalls slice timing and caplet optionality across `PAC`, `Support`, `Z`, `SOFR Floater`, and `Inverse IO` habitats while conserving `100%` of monthly collateral principal, interest, and arbitrage-free market value (`< 1e-10` in production, `< 1e-13` in synthetic lab benchmarks).
+- **Right (`Lab 07` · Vol. I Ch. 21–23 & Vol. II Ch. 18–23):** Agency `REMIC` waterfalls slice timing and caplet optionality across `PAC`, `Support`, `Z`, `SOFR Floater`, and `Inverse IO` habitats while conserving `100%` of monthly collateral principal, interest, and arbitrage-free market value (`< 1e-10` in production, `< 1e-13` in synthetic lab benchmarks).
 
 ---
 
-## The Two-Volume Reference Series (`584` Print Pages)
+## The Two-Volume Reference Series (`57` Chapters · `774` Print Pages)
 
 <table>
 <tr>
@@ -64,29 +64,29 @@ Authored by **Donald A Kayum, MA(Oxon) ACA**, this repository serves as the offi
 ### Volume I — Core Quantitative Treatise
 ***Agency MBS: Markets, Modeling, Valuation, and Risk***  
 *From Borrower Behavior to Portfolio Risk*
-- **Scope:** `27` Chapters · `5` Appendices · `376` Print pp. (`7.0 × 10.0 in`)
+- **Scope:** `27` Chapters (`7` Parts) · `5` Appendices · `410` Print pp. (`7.0 × 10.0 in`) · `30` Vector Figures
 - **Hardcover ISBN-13:** `978-1-0656364-0-3` ([Amazon US](https://amazon.com/dp/1065636407) · [Amazon UK](https://amazon.co.uk/dp/1065636407))
 - **Paperback ISBN-13:** `978-1-0656364-1-0` ([Amazon US](https://amazon.com/dp/1065636415) · [Amazon UK](https://amazon.co.uk/dp/1065636415))
-- **Kindle Edition:** `B0H6LZPSTT` ([Amazon US](https://amazon.com/dp/B0H6LZPSTT) · [Amazon UK](https://amazon.co.uk/dp/B0H6LZPSTT))
-- **Highlights:** `UMBS`/`GNMA` calendars & float · `SOFR` `OIS` stripping & `3F Displaced BGM` · Equity/`PMI`/`MIP` (`HUD ML 2023-05`) · Monotone prepayment lattices, jump `PIDE`s & Empirical Bayes · `Supers`/`Platinums`, `SOFR ARMs` & `5`-state `EBO`s · $\mathbb{P}\to\mathbb{Q}$ `OAS` calibration · `REMIC` algebra · `SR 26-2`, `MAR32`, `ASC 310-20`, `Basel III 250% RWA` & Euler `RAROC`.
+- **Digital PDF / Kindle:** `978-1-0656364-2-7` · Kindle `B0H6LZPSTT` ([Amazon US](https://amazon.com/dp/B0H6LZPSTT) · [Amazon UK](https://amazon.co.uk/dp/B0H6LZPSTT))
+- **Highlights:** `UMBS`/`GNMA` calendars & float · `SOFR` `OIS` stripping & `3F Displaced BGM` · Equity/`PMI`/`MIP` (`HUD ML 2023-05`) · Glass-box monotone prepayment lattices, jump `PIDE`s & Empirical Bayes · `Supers`/`Platinums`, `SOFR ARMs` & `5`-state `EBO`s · $\mathbb{P}\to\mathbb{Q}$ `OAS` calibration · `REMIC` algebra · `SR 26-2`, `MAR32`, `ASC 310-20`, `Basel III 250% RWA` & Euler `RAROC`.
 
 </td>
 <td width="50%" valign="top">
 
-### Volume II — Applied Practitioner Handbook
+### Volume II — Applied Industrial Desk Manual
 ***Agency MBS: Convexity on the Desk***  
-*Pricing, Risk, and P&L Attribution Across Pass-Throughs, CMOs, IO/POs, and MSRs*
-- **Scope:** `19` Chapters · `2` Appendices · `208` Print pp. (`7.0 × 10.0 in`)
+*Trading, Financing, Structuring, Servicing, and Hedging*
+- **Scope:** `30` Chapters (`5` Parts) · `3` Appendices · `364` Print pp. (`7.0 × 10.0 in`) · `57` Figure Plates
 - **Hardcover ISBN-13:** `978-1-0656364-3-4` ([Amazon US](https://amazon.com/dp/1065636431) · [Amazon UK](https://amazon.co.uk/dp/1065636431))
 - **Paperback ISBN-13:** `978-1-0656364-4-1` ([Amazon US](https://amazon.com/dp/106563644X) · [Amazon UK](https://amazon.co.uk/dp/106563644X))
-- **Kindle Edition:** `B0H24NJNJM` ([Amazon US](https://amazon.com/dp/B0H24NJNJM) · [Amazon UK](https://amazon.co.uk/dp/B0H24NJNJM))
-- **Highlights:** `TBA` dollar rolls, implied repo specialness & `CTD` shifts · Double-story spec-pool pay-ups & `TBA` basis hedges · `IO`/`PO` empirical vs. model duration · `FNR`/`FHR`/`GNR` prospectus waterfall rule trees, `0.10y` decrement gates & `RCR` arb · `BWIC` hysteresis · `9`-bucket Daily Explain, `ROAC` & `9`-pillar `MSR` hedging under `VM` limits.
+- **Digital PDF / Kindle:** `978-1-0656364-5-8` · Kindle `B0H24NJNJM` ([Amazon US](https://amazon.com/dp/B0H24NJNJM) · [Amazon UK](https://amazon.co.uk/dp/B0H24NJNJM))
+- **Highlights:** `3`-month `TBA` rolls/flies, two-pillar `UMBS`/`GNMA` pay-ups, `4`-bucket `OAS`/`MRVA` & shaded `BWIC`s · `IO`/`PO` `9-KRD` conservation & `Min-ES` hedging · `8`-chapter Single-Family `MSR` & pipeline manual (`Split Base/XSIO`, `T+1` Cash `VM` trap, `ASC 860-50`, `Basel III 25% CET1` & `GNMA APM 22-09`) · `FNR`/`FHR`/`GNR` prospectus `REMIC`s & Two-Layer `Re-REMIC`s · `±400 bp` risk cubes, `9`-bucket Explain, `FRTB MAR32 PLA`, `ROAC` & stress playbooks.
 
 </td>
 </tr>
 </table>
 
-> **Full 46-Chapter Table of Contents & Team / Enterprise Desk Pack Licensing:** **[BOOK_CONTENTS.md](BOOK_CONTENTS.md)**
+> **Full 57-Chapter Table of Contents & Team / Enterprise Desk Pack Licensing:** **[BOOK_CONTENTS.md](BOOK_CONTENTS.md)**
 
 ---
 
@@ -98,12 +98,12 @@ Verified book readers, university `MFE` / quantitative-finance instructors, and 
 | :---: | :--- | :--- | :--- |
 | **Lab 01** | `32nds` (`100-17+`), `SMM`/`CPR`/`PSA`, `45d`/`50d`/`55d` remittance float & negative convexity | `Ch. 1–4` | `Ch. 1` |
 | **Lab 02** | `SOFR` bootstrapping, `ZCB` martingale alignment (`< 1e-13`), `1F-HW` vs. `3F-BGM` `2s10s` twists | `Ch. 5–7` | `Ch. 3` |
-| **Lab 03** | **Benchmark:** Unconstrained step-trees vs. 1D/2D monotone projections on `OAD` & `OAC` | `Ch. 9–11, 24` | `Ch. 3, 16` |
-| **Lab 04** | `OAS` vs. `ZV-Spread`, `Option Cost` across `2.5%–6.5%` stack & par-bootstrapped `SOFR` `KRD`s | `Ch. 18–19` | `Ch. 3, 14` |
-| **Lab 05** | `TBA` dollar-roll implied financing, `W2D`/`CTD` adverse selection & `LLB`/`NY` pay-ups | `Ch. 20` | `Ch. 2, 4–5` |
-| **Lab 06** | Exact `PV(IO) + PV(PO) = PV(Pool)` recombination, `IO` negative duration & `CPR01` | `Ch. 23` | `Ch. 6–7` |
-| **Lab 07** | `$100M` 5-class `PAC`/`Support`/`Z`/`Floater`/`IIO` REMIC, collar busting & `RCR` parity | `Ch. 21–23` | `Ch. 8–12` |
-| **Lab 08** | `$1.00B` 9-bucket Desk P&L Explain, `FRTB MAR32 PLA` gates & `UMBS` vs. `GNMA` `MSR`s | `Ch. 24–27` | `Ch. 16–19` |
+| **Lab 03** | **Benchmark:** Unconstrained step-trees vs. 1D/2D monotone projections on `OAD` & `OAC` | `Ch. 9–11, 24` | `Ch. 3, 28` |
+| **Lab 04** | `OAS` vs. `ZV-Spread`, `Option Cost` across `2.5%–6.5%` stack & par-bootstrapped `SOFR` `KRD`s | `Ch. 18–19` | `Ch. 3, 6, 26` |
+| **Lab 05** | `TBA` dollar-roll implied financing, `W2D`/`CTD` adverse selection & `LLB`/`NY` pay-ups | `Ch. 20` | `Ch. 2, 4–5, 7` |
+| **Lab 06** | Exact `PV(IO) + PV(PO) = PV(Pool)` recombination, `IO` negative duration & `CPR01` | `Ch. 23` | `Ch. 8–9` |
+| **Lab 07** | `$100M` 5-class `PAC`/`Support`/`Z`/`Floater`/`IIO` REMIC, collar busting & `RCR` parity | `Ch. 21–23` | `Ch. 18–23` |
+| **Lab 08** | `$1.00B` 9-bucket Desk P&L Explain, `FRTB MAR32 PLA` gates & `UMBS` vs. `GNMA` `MSR`s | `Ch. 24–27` | `Ch. 10–17, 28–29` |
 
 - **Request Verified Reader / Faculty Lab Access:** **[Submit Companion Lab Access Request →](https://github.com/dkayum62/agency-mbs/issues/new?template=01_companion_lab_access.yml)**
 - **Course Adoption Syllabus (`12` Weeks):** **[SYLLABUS.md](SYLLABUS.md)**

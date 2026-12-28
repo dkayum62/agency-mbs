@@ -35,7 +35,7 @@ references:
       city: "London"
       country: "GB"
   - type: book
-    title: "Agency MBS: Convexity on the Desk: Pricing, Risk, and P&L Attribution Across Pass-Throughs, CMOs, IO/POs, and MSRs"
+    title: "Agency MBS: Convexity on the Desk: Trading, Financing, Structuring, Servicing, and Hedging"
     authors:
       - family-names: "Kayum"
         given-names: "Donald A"
