@@ -73,7 +73,7 @@ All eight production workstations share a single pure-`float64` `NumPy`/`Numba` 
 
 ## Institutional Demos, Model Validation & Advisory Engagements
 
-Led by **Donald A Kayum, MA(Oxon) ACA** (`30+` years across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent `FHFA AB 2017-03` / structured-mortgage valuation & litigation advisory), institutional engagements are available across four tracks:
+Led by **Donald A Kayum, MA(Oxon) ACA** (four decades across JPMorgan, Credit Suisse, ABN Amro, HSBC, and independent U.S. & European advisory—spanning fixed income & commodities in the 1980s–early 1990s, interest rate & credit derivatives through the 1990s–2000s, and credit derivatives, structured credit & asset-backed securities from the late 2000s to date), institutional engagements are available across four tracks:
 
 1. **`axiomPRISM™ 2.0.0` Platform Demonstrations & Enterprise Licensing** (Eight-desk walkthroughs covering TBA/Spec Pools, REMIC Trading/Structuring, `MSR v2.3` + Hybrid IRD/SABR, Portfolio ALM, and MRM Governance)
 2. **Independent Model Risk Validation & Benchmarking** (`FRB SR 11-7` / `SR 26-2`, `PRA SS1/23`, `OCC 2026-13`, `FHFA AB 2017-03`, and `FRTB MAR32 PLA` shadow-model benchmarking)
